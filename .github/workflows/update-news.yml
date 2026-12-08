@@ -43,7 +43,7 @@ jobs:
           EVENT_USE_BATCH: "on"     # Message Batches(반값). off 면 바로 호출(값 2배)
           EVENT_MAX: "3000"         # 하루 분류 상한(첫 주 밀린 분량을 나눠 처리)
           ARCHIVE_DAYS: "180"
-          BIZ_DAYS: "90"
+          BIZ_DAYS: "30"            # 12-08 형 결정: 사업 90일 보관 해제(허브 news.json 25MiB 한도)
           NEWS_MAX_PAGES: "10"
           DART_API_KEY: ${{ secrets.DART_API_KEY }}
           DART_SOURCE: "on"         # DART 공시를 사업 소식으로 (off 또는 시크릿 없으면 건너뜀)
