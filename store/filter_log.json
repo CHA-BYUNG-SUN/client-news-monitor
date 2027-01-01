@@ -1,765 +1,747 @@
 {
- "generated_at": "2027-01-01T02:23:26.978585+09:00",
+ "generated_at": "2027-01-02T02:36:57.266867+09:00",
  "counts": {
-  "received": 68302,
-  "old": 26539,
-  "no_name": 16184,
-  "list_type": 5467,
-  "ctx": 4536,
-  "ctxwin": 3400,
-  "excl": 306,
-  "mq_reject": 1371,
-  "mq_uncertain": 254,
-  "dup": 3568,
-  "stock_signal": 913,
+  "received": 65668,
+  "old": 26533,
+  "no_name": 15017,
+  "list_type": 5282,
+  "ctx": 4340,
+  "ctxwin": 3130,
+  "excl": 290,
+  "mq_reject": 1216,
+  "mq_uncertain": 230,
+  "dup": 3216,
+  "stock_signal": 793,
   "stock_excluded": 0,
-  "kept": 6677
+  "kept": 6414
  },
  "samples": {
   "no_name": [
    {
-    "code": "878303",
-    "name": "월드시스템(주)",
-    "title": "넷마블 '칠대죄: 오리진', 로그라이트 콘텐츠와 '어설트 모드' 멜리오다...",
-    "description": "넷마블(대표 김병규)은 넷마블에프앤씨가 개발한 오픈월드 액션 RPG '일곱 개의 대죄: 오리진'에 대규모... 신규 영웅의 무기와 속성을 1종으로 통합하고 버스트 시스템을 개편하는 등 전투 및 성장 체계도 손봤다.",
-    "link": "http://game.dailyesports.com/view.php?ud=20261231114349898843da15d9d2_26",
+    "code": "386820",
+    "name": "(주)유앤제이",
+    "title": "BBC가 선정한 '2026 최고의 영화' 26편",
+    "description": "BBC 컬처의 영화평론가 캐린 제임스와 니컬러스 바버가 선정했으며, 우리나라 감독의 영화도 순위권에... 맷 데이먼, 앤 해서웨이, 톰 홀랜드 등 화려한 캐스팅과 놀란 감독 특유의 웅장한 연출력이 완벽하게 어우러졌죠....",
+    "link": "https://www.esquirekorea.co.kr/article/1915521",
+    "pubDate": "2026-12-24",
+    "biz_word": false
+   },
+   {
+    "code": "000DGB",
+    "name": "토트",
+    "title": "뻔한 겨울 외투 말고, 색다른 무언가를 원한다면 바로 ‘이거’요",
+    "description": "여기엔 스키니진과 베이지 톤의 시어링 부츠를 신어 통일감을 줬어요. 프린지 장식의 숄을 둘러 포근함을 더한 룩에는 클래식한 토트백으로 고급스러운 마무리를 선보였습니다.",
+    "link": "https://www.wkorea.com/2026/12/27/%eb%bb%94%ed%95%9c-%ea%b2%a8%ec%9a%b8-%ec%99%b8%ed%88%ac-%eb%a7%90%ea%b3%a0-%ec%83%89%eb%8b%a4%eb%a5%b8-%eb%ac%b4%ec%96%b8%ea%b0%80%eb%a5%bc-%ec%9b%90%ed%95%9c%eb%8b%a4%eb%a9%b4-%eb%b0%94%eb%a1%9c/?utm_source=naver&utm_medium=partnership",
+    "pubDate": "2026-12-27",
+    "biz_word": false
+   },
+   {
+    "code": "870798",
+    "name": "하나테크",
+    "title": "中 물량공세 맞선 K로봇…몸체부터 두뇌까지 CES 총출동",
+    "description": "정밀 감속기 전문기업 에스비비테크도 별도 전시 공간을 마련한다. 기존 전자·자동차 부품업체들도 로봇... 삼성SDS는 이번 CES에서 이기종 로봇을 하나의 시스템으로 관리하는 '로봇 오케스트레이션 플랫폼'을 처음...",
+    "link": "https://www.dailian.co.kr/news/view/1734424/?sc=Naver",
     "pubDate": "2026-12-31",
-    "biz_word": false
+    "biz_word": true
    },
    {
-    "code": "874858",
-    "name": "세종산업",
-    "title": "\"금감원은 남고 한은·예보는 왜 떠나나\"…금융권 노조 6000명 광화문 집...",
-    "description": "국책은행과 금융감독원은 서울에 남으면서 한국은행과 예금보험공사는 세종으로 이전하는 등 대상 기관... 고창균 전국금융산업노조 NH농협지부 위원장은 \"우리는 민간 협동조합이다. 절대 공공기관이 아니다\"라며...",
-    "link": "https://www.news1.kr/finance/bank/6404370",
-    "pubDate": "2026-12-31",
-    "biz_word": false
-   },
-   {
-    "code": "920754",
-    "name": "고려기전",
-    "title": "전이성 전립선암 치료, ADT 시작 후 '6개월'이 중요한 이유",
-    "description": "국내 허가된 ARPI들은 작용 기전이 유사해 한 약을 쓴 뒤 바로 다른 약으로 바꾸는 것은 근거나 합리성이... - mHSPC 환자의 초기 치료 전략을 결정할 때 가장 먼저 고려하는 것은. 개인적으로는 도세탁셀 병용 여부를...",
-    "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045859",
-    "pubDate": "2026-12-30",
-    "biz_word": false
-   },
-   {
-    "code": "W02DSN",
-    "name": "(주)온-ERP",
-    "title": "\"마러라고 노린다\" 이스라엘 첩보에 쿠바 공습…이란전과 판박이",
-    "description": "미국의 쿠바 공습이 '이란 드론이 도널드 트럼프 미국 대통령의 자택을 겨눌 수 있다'는 이스라엘측 첩보에서 비롯됐다는 보도가 나왔다. 29일(현지시간) 주요 외신에 따르면 트럼프 대통령은 지난해 여름 이란이 쿠바에...",
-    "link": "https://view.asiae.co.kr/article/2026123020525506670",
-    "pubDate": "2026-12-30",
-    "biz_word": false
-   },
-   {
-    "code": "W02DSN",
-    "name": "(주)온-ERP",
-    "title": "\"트럼프, 이란 공격 재개 심각하게 검토…오늘 각료회의 소집\"",
-    "description": "쿠바 공습을 단행한 도널드 트럼프 미국 대통령이 이란에 대해서도 대규모 공격 재개를 심각하게 검토 중이라고 미 일간 뉴욕타임스(NYT)가 현지 시각 30일 복수의 소식통을 인용해 보도했습니다. 뉴욕타임스에 따르면 미...",
-    "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5239245",
-    "pubDate": "2026-12-31",
-    "biz_word": false
-   },
-   {
-    "code": "870104",
-    "name": "(주)에너지테크솔루션",
-    "title": "12월 5주 주요 제조업 전망",
-    "description": "빅테크들의 공격적 설비 투자는 당분간 계속될 것\"이라 분석함. 내년 국내 반도체 설비투자는 용인... LG에너지솔루션, 중국 EVE에너지 상대 특허 소송 - 24일 헝가리 튤립이노베이션은 지난달 독일 뮌헨 지방법원에...",
-    "link": "https://www.laborplus.co.kr/news/articleView.html?idxno=42074",
+    "code": "W01EPZ",
+    "name": "네이버랩스(주)",
+    "title": "네이버, 로봇 촉각·사무 자동화 AI 스타트업에 투자",
+    "description": "D2SF는 네이버의 스타트업 투자 조직이다. 오픈그래프랩스는 자체 개발한 촉각 장갑 ‘OGLO’와 카메라 ‘OVISION’으로 로봇 학습용 데이터를 수집한다. 손의 움직임뿐 아니라 영상만으로 알아내기 어려운 접촉 위치와...",
+    "link": "https://www.mydaily.co.kr/page/view/2026122914251328805",
     "pubDate": "2026-12-29",
+    "biz_word": true
+   },
+   {
+    "code": "873794",
+    "name": "서울테크",
+    "title": "전진선 양평군수 \"2027년, 양평 100년 미래 향한 대전환의 해\"",
+    "description": "글로벌 관광·매력·행복·미래도시 4대 비전 제시양평군립병원·서울~양평고속도로 등 역점 추진 이로운넷... 한화리조트 부지를 활용한 양평 친환경 그린테크 밸리 조성은 경기도와 타당성을 검토하고 한화 측과 협력...",
+    "link": "https://www.eroun.net/news/articleView.html?idxno=101340",
+    "pubDate": "2027-01-01",
     "biz_word": false
    },
    {
-    "code": "000CWX",
-    "name": "삼성리서치",
-    "title": "韓·中·日, 전고체 배터리 경쟁 본격화… 가격·기술력이 승부처",
-    "description": "달러를 투자한 데 이어 연구개발팀 인원을 1000명 이상으로 확대했다. 국내에선 삼성SDI가 내년 하반기... SNE리서치에 따르면, 전 세계 전고체 배터리 시장은 2030년 약 122GWh 규모로 성장했다가 2035년 전체 배터리 시장의...",
-    "link": "https://www.seoul.co.kr/news/economy/industry/2026/12/23/20261223500268?wlog_tag3=naver",
-    "pubDate": "2026-12-23",
-    "biz_word": false
-   },
-   {
-    "code": "273771",
-    "name": "(주)대한엔지니어링",
-    "title": "대형주보다 더 뜨겁다… 멜콘·한양디지텍 등 반도체 소부장 주목을",
-    "description": "전공정 장비와 공정 관련 기업인 코미코, 테스, 예스티, 브이엠, 주성엔지니어링도 상승 흐름에 동참하고... AI 반도체와 고성능 시스템반도체 시장 확대 기대가 설계 기업에 대한 관심으로 이어지는 양상이다. 이 밖에...",
-    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518637",
-    "pubDate": "2026-12-29",
-    "biz_word": false
-   },
-   {
-    "code": "955943",
-    "name": "세종기술(주)",
-    "title": "[부산소식]건축행정 2년 연속 1위···생활숙박 지원 성과 외",
-    "description": "28일 세종시 한국교통연구원에서 열린 '2026 지속가능 교통도시 평가' 시상식에서 부산시 관계자들이... 부산시는 과학기술정보통신부, 16개 구군과 함께 운영한 '2026 AI디지털배움터'에 총 9만6688명이 참여했다고 29일...",
-    "link": "https://daily.hankooki.com/news/articleView.html?idxno=1439552",
-    "pubDate": "2026-12-29",
-    "biz_word": false
-   },
-   {
-    "code": "955943",
-    "name": "세종기술(주)",
-    "title": "화력의 나라",
-    "description": "태종은 최무선의 아들 최해산을 발탁해 기술을 키웠고, 세종은 무기를 개량하고 전담 부대를 만들었으며, 문종은 화차를 직접 개발했다. 임진왜란 때는 일본군의 조총을 빠르게 받아들여 군사 체계를 다시 짰다. 19세기...",
-    "link": "https://www.kyosu.net/news/articleView.html?idxno=214333",
+    "code": "000PD5",
+    "name": "(주)모아산업",
+    "title": "[신년인터뷰] 이상천 제천시장 \"의림지뜰 자연치유단지 조성 집중\"",
+    "description": "답보 상태였던 제4산업단지 조성사업을 정상화했고 '제천 시티패스·겨울왕국 축제' 등을 통해 지역경제... 충주시와 공동 대응을 시작으로 단양을 포함한 북부권 지자체, 시민사회, 지역 정치권과 힘을 모아 충북도에...",
+    "link": "https://www.yna.co.kr/view/AKR20261229114700064?input=1195m",
     "pubDate": "2026-12-31",
     "biz_word": false
    },
    {
     "code": "329446",
     "name": "한국자동기술산업",
-    "title": "'만지는 AI' 데이터 주목…네이버, AI 스타트업 2곳에 투자",
-    "description": "네이버 D2SF는 피지컬 AI 데이터 스타트업 '오픈그래프랩스'와 업무 자동화 스타트업 '리추얼리'에 신규... 뒤 한국과 일본 시장에 진출할 계획이다. 양상환 네이버 D2SF 센터장은 \"AI 기술이 실제 산업과 업무 현장으로...",
-    "link": "http://www.financialreview.co.kr/news/articleView.html?idxno=47578",
-    "pubDate": "2026-12-29",
-    "biz_word": true
+    "title": "카스퍼스키 \"2026년 하루 평균 악성 파일 52만 2천개 차단…AI 도구 위장...",
+    "description": "악용을 자동화할 수 있는 환경이 조성되고 있다는 설명이다. 공격자가 시스템에 은밀하게 접근하거나... 이효은 카스퍼스키 한국지사장은 \"한국의 기술 및 제조 산업 생태계는 AI를 폭넓게 도입하고 있지만, 이로 인해...",
+    "link": "https://www.dailysecu.com/news/articleView.html?idxno=210602",
+    "pubDate": "2026-12-30",
+    "biz_word": false
    },
    {
-    "code": "926760",
-    "name": "서울엔지니어링",
-    "title": "올해 정비사업 15개사 수주액 83조 '역대 최대'…현대·삼성이 30조",
-    "description": "현대엔지니어링은 서울세종고속도로 교량 붕괴 사고 여파로 2년 연속 수주 실적이 없었다. 지역별 쏠림 현상도 뚜렷했다. 사업장별 수주 내역을 분석한 결과 10대 건설사 수주액의 약 70%가 서울에 집중됐다....",
-    "link": "https://www.newsis.com/view/NISX20261230_0003929624",
+    "code": "W02DSN",
+    "name": "(주)온-ERP",
+    "title": "MVP 권순우, \"나의 전성기는 아직 오지 않았다\" [2026 테니스코리아 어워...",
+    "description": "자신 역시 부모님이 대출까지 감수하며 해외 투어를 지원해 준 덕분에 지금의 위치에 오를 수 있었다고... 해 온 은사들과 후원사에도 모두 감사의 마음을 전했다. 무엇보다 성적과 관계없이 변함없는 응원을 보내준...",
+    "link": "https://www.tennis.co.kr/news/articleView.html?idxno=54598",
     "pubDate": "2026-12-31",
-    "biz_word": true
+    "biz_word": false
    },
    {
-    "code": "874611",
-    "name": "(주)우리시스템",
-    "title": "책을 사는 대학을 만들자...학술도서 바우처의 가능성",
-    "description": "학생은 제휴된 전자책 플랫폼이나 온라인 유통 시스템에서 필요한 도서를 선택하고 결제 과정에서 바우처를... 학술출판 생태계의 회복은 이제 출판계만의 과제가 아니라 대학과 정부, 우리 사회가 함께 고민해야 할...",
-    "link": "https://www.kyosu.net/news/articleView.html?idxno=214315",
-    "pubDate": "2026-12-31",
+    "code": "000PD5",
+    "name": "(주)모아산업",
+    "title": "이민근 안산시장 신년사, 첨단산업 육성과 제조기업 디지털 전환 지원",
+    "description": "첨단산업을 육성하고 중소 제조기업의 디지털 전환을 지원하겠다고 밝혔다. 이 시장은 지난해 안산시가 시... 이 시장은 시민의 목소리에 귀 기울이고 현장에서 답을 찾으며 함께 뜻을 모아 안산의 미래를 만들어가겠다고...",
+    "link": "https://www.m-i.kr/news/articleView.html?idxno=2037466",
+    "pubDate": "2027-01-01",
+    "biz_word": false
+   },
+   {
+    "code": "W01R5G",
+    "name": "한화정밀기계(주)_ERP",
+    "title": "지정학적 긴장에 방산주 매수세…대형주부터 중소형주까지 러브콜 확산",
+    "description": "정밀유도무기와 방공체계 수출 확대 기대가 반영되는 모습이다. 한화시스템은 방산 전자장비와 레이더... 지상무기와 기계·부품 분야에서도 상승 종목이 이어진다. 현대로템은 K2 전차 수출 확대 기대가 반영되는 대표...",
+    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516261",
+    "pubDate": "2026-12-21",
     "biz_word": false
    },
    {
     "code": "955943",
     "name": "세종기술(주)",
-    "title": "여주 가볼 만한 곳, 전통 건축과 지역의 역사문화 명소",
-    "description": "세종대왕 재위 기간에 이루어진 학문과 과학기술의 발전, 한글 창제 등과 관련된 내용을 살펴볼 수 있다. 조선왕릉의 조성 배경과 역사적 의미를 이해할 수 있는 전시자료도 마련돼 있다. 인근 왕릉과 연계해 조선시대...",
-    "link": "https://www.joongangenews.com/news/articleView.html?idxno=573350",
+    "title": "국립한밭대 '제14회 한밭모비 AI PhysiCar 캠프' 성료",
+    "description": "산업통상부와 한국산업기술진흥원의 후원으로 열린 이번 캠프는 최신 AI 기술을 자율주행 모빌리티... 홍익대 세종) 공학계열 학생 32명이 참여했다. 참가 학생들은 서로 다른 대학과 전공, 학년으로 4인 1조 팀을...",
+    "link": "https://www.ggilbo.com/news/articleView.html?idxno=1202618",
+    "pubDate": "2026-12-30",
+    "biz_word": false
+   },
+   {
+    "code": "874611",
+    "name": "(주)우리시스템",
+    "title": "[신년사] 최태원 \"AI 시대, 기업 작동 원리부터 다시 설계해야\"···SK그...",
+    "description": "경영 시스템도 AI 시대에 맞게 근본적으로 바꿔야 한다는 주문이다. 최 회장은 1일 SK그룹 구성원에게 보낸... 그는 \"미래가 어떤 모습일지 그 누구도 정답을 알지 못한다\"면서도 \"수년 뒤 우리가 서 있을 자리, 그곳이 바로...",
+    "link": "https://www.smartbizn.com/news/articleView.html?idxno=164088",
+    "pubDate": "2027-01-01",
+    "biz_word": false
+   },
+   {
+    "code": "000CWX",
+    "name": "삼성리서치",
+    "title": "삼전닉스, 낙관도 비관도 빗나갔다..신영증권 애널 17인의 반성문",
+    "description": "삼성전자와 SK하이닉스 주가가 무섭게 오르던 올해 상반기, 신영증권의 두 증시 전문가는 시장을 전혀 다르게 바라봤다. 김학균 리서치센터장은 반도체 호황이 언제까지 이어질지 의심했다. 오랜 기간 반도체 산업을...",
+    "link": "https://www.peoplewatch.co.kr/article/view/ppw202612300010",
+    "pubDate": "2026-12-30",
+    "biz_word": false
+   },
+   {
+    "code": "874858",
+    "name": "세종산업",
+    "title": "세종시, 내년 예산 2조 1579억원…시민 일상 개선에 우선 투입",
+    "description": "세종 스마트 국가산업단지의 부지조성공사는 내년 상반기 시작하며 시가 기반시설 설치를 직접 챙겨 추진 속도를 높인다. 창업기업에는 1305억 원 규모 벤처투자 펀드로 성장을 지원한다. 7월 개최하는 '2027 핵테온 세종...",
+    "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7201257",
     "pubDate": "2026-12-30",
     "biz_word": false
    },
    {
     "code": "877718",
     "name": "(주)화인",
-    "title": "네오티스·삼성전기 솟구쳤다…AI 서버 기판 전쟁 불붙은 진짜 이유",
-    "description": "화인써키트와 인터플렉스, 타이거일렉, 뉴프렉스, 현우산업은 하락하고 있다. 같은 PCB 업종에 속하더라도 주력 제품과 고객사, 전방 산업의 차이에 따라 수급이 다르게 움직이는 모습이다. 기판 소재와 필름, 동박 관련...",
-    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515261",
-    "pubDate": "2026-12-17",
+    "title": "보일러업계, 생활가전·산업용 냉각설비로 성장 찾는다",
+    "description": "2006년 범양냉방(현 귀뚜라미범양냉방), 2008년 신성엔지니어링, 2009년 화인텍센추리(현 센추리)를 차례로 인수하며 냉동공조 사업을 키웠다. 귀뚜라미그룹이 10월 1일 공개한 자료에 따르면 지난해 계열사 전체 매출...",
+    "link": "http://www.4th.kr/news/articleView.html?idxno=2124705",
+    "pubDate": "2026-12-22",
+    "biz_word": true
+   },
+   {
+    "code": "989823",
+    "name": "미래산업(주)ATE_ERP",
+    "title": "'GDP 4.5만 달러'의 역설…'반도체 외끌이' 넘어 동반성장 새 판 짠다",
+    "description": "다만 반도체 쏠림은 심각하다. 한국개발연구원(KDI)은 반도체 기여도가 지난해의 절반, 올해(3.9%)의 3분의... 미래 산업으로 파이를 키우고 자본시장에서 과실을 나누며 포용금융으로 안전망을 보강할 때, 외형...",
+    "link": "https://www.m-i.kr/news/articleView.html?idxno=2033487",
+    "pubDate": "2026-12-31",
     "biz_word": false
    },
    {
-    "code": "W0634V",
-    "name": "SKON",
-    "title": "[단독]SK그룹, ‘노조위원장 특혜 의혹’ SK인텔릭스 자체 감사 착수",
-    "description": "최성환 사장은 현재 SK인텔릭스의 미래 성장동력인 웰니스 로봇 사업 ‘나무엑스’의 경영자문(EA)을 맡고 있다. 지난해 SK인텔릭스 사업부문의 영업이익은 550억원으로 SK네트웍스 전체 연결 영업이익의 64%에 해당한다....",
-    "link": "https://www.edaily.co.kr/News/Read?newsId=05926966645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-    "pubDate": "2026-12-23",
+    "code": "870428",
+    "name": "캐스",
+    "title": "테슬라 전기트럭, 양산체제로 승부수",
+    "description": "현재 전기트럭 시장에서는 프레이트라이너 'e캐스캐디아'와 볼보 'VNR 일렉트릭'이 판매 중이며, 메르세데스-벤츠는 2024년 11월부터 장거리용 'e악트로스 600'을 양산하고 있다. 중국은 보급 속도가 훨씬 빨라 지난 9월...",
+    "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=174352",
+    "pubDate": "2026-12-27",
+    "biz_word": true
+   },
+   {
+    "code": "989642",
+    "name": "삼성전자㈜-생산기술연구소_ERP",
+    "title": "반도체 투자 확대에도 기계·금속업계 수주 한파",
+    "description": "반도체 등 첨단산업의 설비투자가 늘고 있지만 충남북부 기계·금속업계는 오히려 신규 수주 부진과 거래처의 주문 감소를 우려하고 있다. 전기·전자 업종을 제외한 대부분의 업종에서 경기 악화 전망이 우세한...",
+    "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2324145",
+    "pubDate": "2026-12-30",
+    "biz_word": true
+   },
+   {
+    "code": "874611",
+    "name": "(주)우리시스템",
+    "title": "[인사] 울주군, 국세청, BNK금융지주 외",
+    "description": "홍철수 ◆우리자산운용 ▷전무 승진 △마케팅/시너지부문 전무 문희섭 △주식운용부문 전무 이상민 ▷상무... 전보 △코어시스템실 김성철 △종합금융2부 심의권 △종합금융사업추진부 임창혁 △Syndication부 이상진...",
+    "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455731",
+    "pubDate": "2026-12-31",
     "biz_word": false
    },
    {
-    "code": "000PD5",
-    "name": "(주)모아산업",
-    "title": "한국국토정보공사, 적자 822억→190억 축소…경영 정상화 시동",
-    "description": "산업재해 발생 건수 역시 2021년 32건에서 올해 11건으로 65% 넘게 감소했다. 단순 허리띠 졸라매기만으로는... 어명소 한국국토정보공사 사장은 \"어려운 경영 여건 속에서도 임직원들이 힘을 모아 노력해온 결과\"라면서...",
-    "link": "http://www.newslock.co.kr/news/articleView.html?idxno=143666",
-    "pubDate": "2026-12-29",
+    "code": "984609",
+    "name": "(주)대성시스템",
+    "title": "작업마다 센서로 데이터화…숙련공 경험 학습한 AI, 불량 60% 줄였다",
+    "description": "성원에 따르면 AI 기반 품질검사 시스템 도입 후 표면 불량률은 3%에서 1.2%로 60% 줄었다. 지난달 29일 전남... 대구의 초정밀부품 제조기업인 대성하이텍은 300억원을 투자해 AI 기반 의료기기 전용 생산공장 구축에 나섰다....",
+    "link": "https://www.edaily.co.kr/News/Read?newsId=01374326648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "pubDate": "2027-01-01",
     "biz_word": false
    },
    {
-    "code": "W0634V",
-    "name": "SKON",
-    "title": "SK하이닉스, 순현금 99조원…AI 호황에 달라진 돈 쓰는 법",
-    "description": "AI 반도체와 데이터센터뿐 아니라 로봇과 자율주행 등으로 AI 활용 영역이 확대되면서 관련 산업의 성장에 따른 투자 수익을 확보할 기회도 늘고 있다. 하지만 SK하이닉스가 개별 투자 대상 기업을 직접 선정하지는...",
-    "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318555",
+    "code": "877752",
+    "name": "(주)삼우엔지니어링",
+    "title": "[초대석] ①“1등 CM의 다음 50년, ‘내실경영’과 종합 PM으로 판 바꾼...",
+    "description": "창립 50주년 맞은 삼우CM 허인 사장 “2014년 삼우건축과 분할할 당시의 임원들이 지금도 그대로 함께... 현재 50~70명 수준인 설계 인력도 기존 디자인 중심에서 반도체·하이테크 엔지니어링 설계로 보폭을 넓힐...",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612212237594050306",
     "pubDate": "2026-12-24",
     "biz_word": false
    },
    {
     "code": "874858",
     "name": "세종산업",
-    "title": "[스트레이트뉴스 여론조사] 국민 과반, 내년 경제상황 \"더 나빠질 것\"…...",
-    "description": "[사진=연합뉴스] ◇ 산업도시 민생경제 회복 요구 높아…서울은 부동산·주거비 안정 권역별로는 부산·울산·경남에서 민생경제 활성화를 최우선 국정과제로 꼽은 응답이 43.9%로 가장 높았다. 이어 대전·세종·충청...",
-    "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318827",
-    "pubDate": "2026-12-30",
-    "biz_word": false
-   },
-   {
-    "code": "870104",
-    "name": "(주)에너지테크솔루션",
-    "title": "고려대, CES 2027 최고혁신상·혁신상 수상… 주요 창업기업 4개사 글로...",
-    "description": "의료솔루션) △엔씨에너지(하이브리드 에너지시스템) △씨큐립톤(개인정보보호형 AI영상보안)... 안암145는 고려대 기술지주 투자 유치와 딥테크 TIPS 선정을 비롯해 유엔개발계획(UNDP)의 라이베리아 지급업무...",
-    "link": "https://www.dt.co.kr/article/12102972?ref=naver",
-    "pubDate": "2026-12-29",
-    "biz_word": false
-   },
-   {
-    "code": "955943",
-    "name": "세종기술(주)",
-    "title": "농어촌발전대상에 조만희·이상헌씨 영예",
-    "description": "충남도가 수여하는 제34회 충남농어촌발전대상 축산부문에서 조만희 전국한우협회 대전세종충남도지회장과... 생산기술 보급 및 농가 소득 향상에 기여한 공로를 인정받았다. 조사료 생산장비의 효율적인 활용과 적기...",
-    "link": "https://www.chukkyung.co.kr/news/articleView.html?idxno=84489",
+    "title": "내년 퇴직공직자 취업심사 기관 2만6864곳....올해보다 579곳↑",
+    "description": "com 세종 정부세종청사 인사혁신처 [사진=유대길 기자 dbeorlf123@ajunews.com] 내년에 공직자가 퇴직 후... 세부 분야별로는 방위산업 46곳, 국민안전 172곳, 건축·건설 3057곳으로 확정됐다.",
+    "link": "https://www.ajunews.com/view/20261231083726877",
     "pubDate": "2026-12-31",
-    "biz_word": false
-   },
-   {
-    "code": "W02DSN",
-    "name": "(주)온-ERP",
-    "title": "[공식] 아내 임신 전 외도 '규칙 부부' 오늘 못 본다..'이숙캠' 휴방 결...",
-    "description": "'이혼숙려캠프'가 한 주 휴방한다. 31일 JTBC에 따르면 이날 방송 예정이었던 JTBC '이혼숙려캠프'는... 앞서 '규칙 부부'는 자신만의 규칙으로 가족들을 통제해 온 아내와 아내가 임신하기 몇 달 전부터 외도를...",
-    "link": "https://www.starnewskorea.com/broadcast-show/2026/12/31/2026123109203667040",
-    "pubDate": "2026-12-31",
-    "biz_word": false
-   },
-   {
-    "code": "871408",
-    "name": "(주)산호기계",
-    "title": "아야나 호스피탈리티, 인도네시아 4개 호텔·리조트 어스체크 인증 유지",
-    "description": "새롭게 도입한 퇴비화 기계는 음식물 및 주방 폐기물을 정원과 아야나 팜에서 활용할 퇴비로 전환하고... 리조트 내 마린 디스커버리 센터에서는 상주 해양생물학자로부터 산호의 성장 과정과 산호초가 해양 생물에게...",
-    "link": "https://www.fashionbiz.co.kr/article/232041",
-    "pubDate": "2026-12-22",
-    "biz_word": false
-   },
-   {
-    "code": "876216",
-    "name": "(주)제론",
-    "title": "이화여대, 기술교류회 '테크·비즈 이화 2026' 개최",
-    "description": "우수기업 IR 세션에서는 엔파운드리, 키키엑스, 제론엑스, 그래비스 등 창업기업 4곳이 자동차 부품 실시간 계측, 아동 언어발달 AI 솔루션, 고령자 디지털 돌봄, 바이오마커 분리 기술 등 혁신기술과 사업화 전략을...",
-    "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2504929",
-    "pubDate": "2026-12-16",
-    "biz_word": false
-   },
-   {
-    "code": "878303",
-    "name": "월드시스템(주)",
-    "title": "올해 서울 아파트 거래 17% 줄었는데…6억원 이하 매물은 10% 늘었다",
-    "description": "서울 송파구 롯데월드타워에서 바라본 한강변 아파트 단지의 모습 [사진=뉴스핌DB] ◆ 고가 아파트 매수... 공개시스템 자료를 분석한 결과 올해 1~11월 서울 아파트 개인 간 중개거래는 5만7089건으로 지난해 같은...",
-    "link": "https://www.newspim.com/news/view/20261231000222",
-    "pubDate": "2026-12-31",
-    "biz_word": false
-   },
-   {
-    "code": "W05A7B",
-    "name": "(주)이원이노텍",
-    "title": "LG이노텍, 3조원 들여 AI 반도체 기판 키운다…국내·베트남 쌍끌이 투자",
-    "description": "신공장 건설에 2조3000억원…AI 가속기용 고사양 시장 공략 LG이노텍이 AI 반도체 수요 확대에 맞춰... 국내와 베트남으로 생산지를 이원화해 생산성과 수익성을 함께 끌어올린다는 전략이다. FC-BGA 기판은 고성능...",
-    "link": "https://biz.chosun.com/it-science/ict/2026/12/15/QMC2F2OAFZH2BPZQNWT3NQLNXE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-    "pubDate": "2026-12-15",
-    "biz_word": true
-   },
-   {
-    "code": "W04GLO",
-    "name": "(주)필에너지",
-    "title": "공개오디션 선발 84명 청년음악가 담대한 도전...'파파 페스티벌 오케스...",
-    "description": "음악적 에너지와 호흡을 만들어낼지 기대를 모은다. 한국의 지휘자와 청년 오케스트라, 일본과 베트남의... 역동적인 에너지로 가득한 3악장이 선명한 대비를 이룬다. 특히 금관악기 가운데 호른만을 사용한 관현악...",
-    "link": "https://daily.hankooki.com/news/articleView.html?idxno=1439426",
-    "pubDate": "2026-12-28",
-    "biz_word": true
-   },
-   {
-    "code": "870323",
-    "name": "(주)코윈테크",
-    "title": "2027년 실적 저점 통과·ESS 수요 기대 맞물려…나노신소재·펨트론 두 ...",
-    "description": "제이스로보틱스와 코윈로보틱스, 신성델타테크, 성우하이텍, 영화테크, 삼기에너지솔루션즈 등은 각 사업 영역에서 배터리 제조 및 부품 공급망과 연결된다. 제조업 전반의 자동화 투자 확대는 장기적으로 관련 기업들의...",
-    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513909",
-    "pubDate": "2026-12-14",
-    "biz_word": false
-   },
-   {
-    "code": "921649",
-    "name": "코리아이플랫폼(주)_ERP",
-    "title": "최고 20.1% 돌파 '굿파트너2', 장나라X김혜윤 연대→박해진 신경전…관...",
-    "description": "(닐슨코리아 기준). 순간 최고 20.1%까지 치솟으며 동시간대 전 채널 및 금토드라마 1위를 지켰고, 2049 시청률은 최고 6%, 평균 5.4%로 한 주간 방송된 전체 프로그램 1위에 올랐다. 굿데이터코퍼레이션 공식 플랫폼 펀덱스...",
-    "link": "https://ent.sbs.co.kr/news/article.do?article_id=E10010327091&plink=ORI&cooper=NAVER",
-    "pubDate": "2026-12-30",
-    "biz_word": false
-   },
-   {
-    "code": "874858",
-    "name": "세종산업",
-    "title": "'부산 이전' 코트라 등 6개 기관 노조, 오늘 서울 광화문서 지방이전 반...",
-    "description": "내고 세종 이전 결정 철회를 촉구했다. 새마을금고중앙회 노조는 이번 지방 이전 계획에 포함된 농협·수협·산림조합 등 협동조합 중앙회 노조, 전국금융산업노동조합(금융노조)와 29일 공동투쟁본부를 출범하고 공동...",
-    "link": "https://www.busan.com/view/busan/view.php?code=2026123107524132450",
-    "pubDate": "2026-12-31",
-    "biz_word": false
-   },
-   {
-    "code": "873794",
-    "name": "서울테크",
-    "title": "배경훈 부총리 \"프론티어 AI 개발 본격 착수\"…글로벌 AI 강국 도약",
-    "description": "배경훈 부총리 겸 과학기술정보통신부 장관이 지난해 12월 21일 오전 서울 중구 롯데호텔에서 열린 '피지컬... 프론티어 AI 개발 사업은 글로벌 빅테크의 최상위 AI 모델과 경쟁할 수 있는 국산 AI 모델을 확보하는 데...",
-    "link": "https://news.mtn.co.kr/article/2026123118191924529",
-    "pubDate": "2027-01-01",
-    "biz_word": true
-   },
-   {
-    "code": "W02DSN",
-    "name": "(주)온-ERP",
-    "title": "마러라고서 판 넓히는 정용진…美 기술·亞 자본 잇는다",
-    "description": "아시아투데이 이창연 기자 = 정용진 신세계그룹 회장이 미국 첨단산업 투자에 일본·대만 경제계와의 협력 카드를 꺼냈다. 미국의 혁신 기술과 한·일·대만 기업의 산업·투자 역량을 결합해 새로운 사업 기회를...",
-    "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261231010012232",
-    "pubDate": "2026-12-31",
-    "biz_word": false
-   },
-   {
-    "code": "874858",
-    "name": "세종산업",
-    "title": "HD현대중공업, 노사 '산업전환 특별협약' 체결·'다산정약용함' 인도식...",
-    "description": "HD현대중공업 노사는 '산업전환 특별협약'을 체결했으며 HD현대중공업은 울산조선소에서 다산정약용함의... HD현대중공업이 독자 설계·건조한 다산정약용함은 길이 170m, 폭 21m, 경하톤수 8,200톤 규모로, 기존 세종대왕급...",
-    "link": "https://www.wsobi.com/news/articleView.html?idxno=401019",
-    "pubDate": "2026-12-30",
-    "biz_word": false
-   },
-   {
-    "code": "874611",
-    "name": "(주)우리시스템",
-    "title": "[Ai 클로드] 2026 혈우사회 10대 뉴스…치료의 진보, 제도는 어디까지 따...",
-    "description": "헴제닉스의 급여 지연은 향후 등장할 고가 유전자치료제를 우리 건강보험 제도가 어떤 기준으로 평가하고... 지원 시스템(CDSS) 개발에 나섰다. 연구진은 약 30년간 축적된 국내 환자 의료데이터와 3,000여 장의 엑스레이...",
-    "link": "https://www.hemophilia.co.kr/news/articleView.html?idxno=46616",
-    "pubDate": "2026-12-30",
-    "biz_word": false
-   },
-   {
-    "code": "870798",
-    "name": "하나테크",
-    "title": "[마켓H] 증권사, AI 중심 조직 대수술…미래 경쟁력 선점 나서",
-    "description": "28일 금융투자업계에 따르면 KB증권과 NH투자증권, 하나증권 등 주요 증권사들은 최근 조직개편을 통해 AI... NH투자증권은 기존 IT 지원 성격의 O&T부문을 AI&테크부문으로 재편하고 산하에 AX본부와 AI개발솔루션부를...",
-    "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=898940",
-    "pubDate": "2026-12-28",
     "biz_word": false
    },
    {
     "code": "329446",
     "name": "한국자동기술산업",
-    "title": "네이버 D2SF, 피지컬 AI·기업 AX 스타트업 2곳 신규 투자",
-    "description": "네이버 D2SF가 피지컬 AI 데이터 스타트업 오픈그래프랩스와 기업 업무 자동화 스타트업 리추얼리에 신규... 뒤 한국과 일본 시장에 진출할 계획이다. 양상환 네이버 D2SF 센터장은 \"AI 기술이 실제 산업과 업무 현장으로...",
-    "link": "https://www.epnc.co.kr/news/articleView.html?idxno=411899",
+    "title": "[새로 쓰는 2027 대한민국 성장공식-①] 성장의 시대를 넘어 생존과 도약...",
+    "description": "한국은 반도체와 자동차, 조선, 배터리 등 제조업 기반을 갖추고 있다는 점에서 산업 전환의 기회를 확보하고 있다. 반도체 기술을 바탕으로 AI 인프라 시장에서 경쟁력을 높이고, 자동차와 제조업에 로봇·AI 기술을 접목해...",
+    "link": "https://www.newsian.co.kr/news/articleView.html?idxno=104226",
+    "pubDate": "2027-01-01",
+    "biz_word": false
+   },
+   {
+    "code": "W0634V",
+    "name": "SKON",
+    "title": "[더벨][코스닥 신사업 '옥석 가리기'] 보안주 탈바꿈 추진 네이블, 단독...",
+    "description": "코스닥 상장사 네이블이 4년간 이어 온 공동대표 체제를 끝내고 단독대표 체제로 전환한다. 사이버보안을... 5G 특화망을 활용한 망분리, 이스라엘 보안기업 펜테라(Pentera)의 자동화 모의해킹 솔루션, 미국 아일랜드...",
+    "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612301529432000101315",
+    "pubDate": "2026-12-31",
+    "biz_word": false
+   },
+   {
+    "code": "878303",
+    "name": "월드시스템(주)",
+    "title": "[칠대죄 오리진] 멜리오다스 참전하고 새해 보상 쏟아진다",
+    "description": "넷마블이 오픈월드 액션 RPG '일곱 개의 대죄: Origin'에 신규 영웅 '「어설트 모드」 멜리오다스'를 추가하고... 전투 시스템도 개편했다. 신규 영웅의 무기와 속성을 기존 3종에서 1종으로 통합해 성장 부담을 낮췄으며...",
+    "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=114422",
+    "pubDate": "2026-12-31",
+    "biz_word": false
+   },
+   {
+    "code": "W01EPZ",
+    "name": "네이버랩스(주)",
+    "title": "텍스트·이미지 넘어 '현장' 공략…네이버, 피지컬 AI·AX 투자 보폭 확...",
+    "description": "29일 네이버의 스타트업 투자 조직 D2SF는 피지컬 AI 데이터 기업 오픈그래프랩스와 업무 자동화 기업 리추얼리에 신규 투자했다고 밝혔다. 구체적인 투자 규모는 비공개다. 오픈그래프랩스는 사람의 손 움직임과 촉각...",
+    "link": "https://www.bloter.net/news/articleView.html?idxno=682731",
     "pubDate": "2026-12-29",
     "biz_word": true
    },
    {
-    "code": "982165",
-    "name": "필엔지니어링",
-    "title": "국세청, 2027년 모범납세자 후보 646명 공개 검증",
-    "description": "삼보산업 ▲풀꽃시인 ▲주식회사 필 택 ▲주식회사 우주이엔씨 ▲메디몽 주식회사(medi mon Co.,Ltd.)... 대성주방 ▲에스엠에스코리아주식회사 ▲대동엔지니어링 ▲태영산구국제물류 주식회사 ▲나주비뇨의학과의원...",
-    "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001019",
-    "pubDate": "2026-12-16",
+    "code": "980697",
+    "name": "창성",
+    "title": "日서 차량 구조한 버스 기사들에 감사장",
+    "description": "감사장 수여 대상은 조재구(남부여객), 박형곤(신성여객), 천상욱(태영버스), 김태형(금진여객), 이종열(동남여객), 김성용(동진여객), 서종학(성원여객), 노순욱(영신여객), 박경수(창성여객), 박진곤(태진여객) 지부장 등...",
+    "link": "https://www.segye.com/newsView/20261214515340?OutUrl=naver",
+    "pubDate": "2026-12-14",
+    "biz_word": false
+   },
+   {
+    "code": "870798",
+    "name": "하나테크",
+    "title": "메타 AI 수장 \"AI가 인간보다 돈 더 잘 벌 것\"…발언 파문",
+    "description": "그는 메타가 머지않아 세계 경제를 좌우할 소수의 AI 연구소 가운데 하나가 될 것으로 판단했다고 밝혔다. 왕은 빅테크 기업들이 \"마치 뼛속의 골수를 빨아먹듯 인간 사회와 경제 전체를 서서히 빈껍데기로 만들 것...",
+    "link": "https://www.mstoday.co.kr/news/articleView.html?idxno=200927",
+    "pubDate": "2026-12-30",
+    "biz_word": false
+   },
+   {
+    "code": "920754",
+    "name": "고려기전",
+    "title": "수가협상 밴드 배분도 모형화...건보공단, 유형별 인상률 산정체계 손질",
+    "description": "특성을 고려한 배분모형 개발 ▲환산지수 적용체계 구체화 및 수용성 검토 등이다. ◆ SGR 한계 보완한 BAP... 수가조정 기전 간 관계 설정도 연구 대상에 포함됐다. 최근 상대가치점수 개편과 필수의료 정책수가 신설...",
+    "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3020094",
+    "pubDate": "2026-12-30",
+    "biz_word": false
+   },
+   {
+    "code": "000PD5",
+    "name": "(주)모아산업",
+    "title": "[신년인터뷰] 사순문 장흥군수 \"민생경제 안정, 지역경제 활력\"",
+    "description": "그는 \"어려운 여건 속에서도 군민과 장흥군의회, 공직자들이 함께 힘을 모아 장흥 발전의 기반을 마련했다\"며... 미래산업 육성에도 속도를 낸다. 해양·농생명 산업 특구 지정을 구체화하고 연구기관 및 바이오 인프라와...",
+    "link": "https://www.yna.co.kr/view/AKR20261229112400054?input=1195m",
+    "pubDate": "2026-12-31",
+    "biz_word": false
+   },
+   {
+    "code": "000URB",
+    "name": "(주)세미하이텍",
+    "title": "부산테크노파크, 2026년 10대 대표성과 발표…지역산업 혁신과 미래 성...",
+    "description": "효성전기, 성우하이텍, 카이엠, 에스앤티모티브 등 지역 중견기업 4곳이 제시한 2027~2030년 총 2,020억 원... 사업에 참여한 지역 기업 씨넷, 랩오투원, 세미파워 등 3곳이 정부 연구개발(R&D) 과제에 선정되면서 약 39억 3...",
+    "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2509322",
+    "pubDate": "2026-12-28",
+    "biz_word": false
+   },
+   {
+    "code": "921649",
+    "name": "코리아이플랫폼(주)_ERP",
+    "title": "W컨셉, 새해 기획전 ‘뉴이어위크’… 양띠 아이템부터 웰니스까지",
+    "description": "W컨셉 뉴이어위크 포스터 더블유컨셉코리아(대표 이지은)의 패션 플랫폼 ‘W컨셉’이 오는 1월 1일부터 17일까지 새해 기획전 ‘뉴이어위크(NEW YEAR WEEK)’를 연다. 2027년 정미년 붉은 양의 해를 주제로 패션·키즈...",
+    "link": "https://www.fashionbiz.co.kr/article/232192",
+    "pubDate": "2026-12-30",
+    "biz_word": false
+   },
+   {
+    "code": "329446",
+    "name": "한국자동기술산업",
+    "title": "중국에 판 韓 반도체 장비, 수리도 美 허락받아야 하나",
+    "description": "최첨단 인공지능(AI) 반도체뿐 아니라, 한국을 비롯한 동맹국에서 만든 반도체 제조 장비의 대중국... 미 헌법에 따르면 대통령이 법안을 이송받은 뒤 거부권을 행사하지 않으면 해당 법안은 자동으로 시행된다. 韓이...",
+    "link": "https://weekly.donga.com/3/all/11/6520333/1",
+    "pubDate": "2026-12-31",
+    "biz_word": false
+   },
+   {
+    "code": "W0634V",
+    "name": "SKON",
+    "title": "[총수家] 최태원 SK그룹 회장 ⑫ㅣ \"수출 성과, 기술·사람에 재투자\"…...",
+    "description": "겸 SK그룹 회장 (사진=연합뉴스) 최태원 대한상공회의소 회장이 6년간의 재임 기간 동안 느낀 문제의식과... 추경호 대구시장은 대구가 AI와 로봇을 결합한 새로운 산업 변화를 추진하고 있다고 설명했다. 그는...",
+    "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640019",
+    "pubDate": "2026-12-30",
     "biz_word": true
    },
    {
     "code": "000PD5",
     "name": "(주)모아산업",
-    "title": "\"삼전 45만→32만, 하닉 300만→190만 목표가 뚝\"…4분기 영업익은 나란...",
-    "description": "김 연구원은 현 주가가 내년 예상 주가순자산비율(PBR) 1.3배로 업종 내 최저 수준이라며 \"전방산업 우려... [株토피아]는 국내 주요 증권사 리포트를 모아 전달하는 AI 기반 주식 리포트 브리핑 콘텐츠입니다....",
-    "link": "https://www.fnnews.com/news/202612301023071291",
-    "pubDate": "2026-12-30",
-    "biz_word": false
-   },
-   {
-    "code": "W02DSN",
-    "name": "(주)온-ERP",
-    "title": "거짓말, 듣는 사람보다 하는 사람이 더 지친다... 쪼개진 '나'를 따로따...",
-    "description": "비슷한 고민을 안고 온 부모 몇 분의 이야기를 엮은 장면이다. 초등학교를 막 졸업한 열세 살 아이가 밝고... 낡은 리본 하나를 훔쳤다가 발각되자, 요리사 마리옹이 준 것이라고 둘러댔다. 실은 마리옹에게 주고 싶던...",
-    "link": "https://www.hankookilbo.com/news/article/A2026122813280000850?did=NA",
-    "pubDate": "2026-12-31",
-    "biz_word": false
-   },
-   {
-    "code": "873794",
-    "name": "서울테크",
-    "title": "농기계 자율주행 아그모, 40억원 시리즈A 투자유치",
-    "description": "애그테크 스타트업 아그모가 40억원 규모의 시리즈A 투자 유치를 마쳤다고 29일 밝혔다. 누적 투자금은... 아그모는 2022년 8월 서울대학교 바이오시스템공학과 연구진이 공동 창업한 회사다. 농기계 자율주행 솔루션으로...",
-    "link": "https://platum.kr/archives/302348",
-    "pubDate": "2026-12-29",
-    "biz_word": true
-   }
-  ],
-  "list_type": [
-   {
-    "code": "879551",
-    "name": "자화전자(주)",
-    "title": "신제품 뚜껑 열기도 전에 단가표부터 뒤졌다… 제이앤티씨·엠씨넥스 '...",
-    "description": "이 밖에 한솔테크닉스와 인탑스, 모베이스, 알에프텍, 시노펙스, PS일렉트로닉스, 켐트로닉스, 레몬, 자화전자, 앤디포스도 상승세다. 자화전자는 카메라용 액추에이터 등 정밀 부품 사업을, 켐트로닉스는 전자부품과...",
-    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516332",
-    "pubDate": "2026-12-21",
+    "title": "두산 박정원 회장 \"AI 시대 기회 잡자\"…적기 투자·실행 강조",
+    "description": "박 회장은 130년이 넘는 역사 속에서 산업 환경의 변화에 대응하며 성장해 온 두산그룹의 저력을 강조했다. 박 회장은 \"자신감을 갖고 안목과 역량, 실행력을 모아 2027년에도 두산의 역사에 자랑스러운 이정표를 세워...",
+    "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=132128",
+    "pubDate": "2027-01-01",
     "biz_word": true
    },
    {
-    "code": "989642",
-    "name": "삼성전자㈜-생산기술연구소_ERP",
-    "title": "[신년사] 오중기 더불어민주당 경북도당위원장",
-    "description": "HD현대로보틱스, 에스엘, 뉴로메카, 자화전자, 삼성전자, LG이노텍 등 16개 선도기업이 나서 현재 1%에 그치고 있는 휴머노이드 글로벌 생산량을 2030년까지 AI로봇 20만 대를 보급해 20%까지 달성한다는 구체적인 목표를...",
-    "link": "https://www.eroun.net/news/articleView.html?idxno=101260",
+    "code": "920754",
+    "name": "고려기전",
+    "title": "약정원, 비만 환자 영양치료 소개…GLP-1 부작용 관리도",
+    "description": "약물치료를 고려해야 한다고 설명했다. 리뷰는 비만을 유발할 수 있는 약물과 식사 유형별 특성, 중환자 치료 시 비만 환자의 영양관리 등을 다뤘다. 약물치료의 적응증과 치료 반응 평가 기준, 비만치료제의 작용 기전과...",
+    "link": "https://www.dailypharm.com/user/news/346198?REFERER=NP",
+    "pubDate": "2026-12-28",
+    "biz_word": false
+   },
+   {
+    "code": "874611",
+    "name": "(주)우리시스템",
+    "title": "[패트롤] 고양시-김포시-남양주시-양주시-파주시",
+    "description": "장애아동과 비장애아동이 함께 이용할 수 있는 포용적 돌봄 환경 조성을 목표로 우리아이행복돌봄센터... 교통관리 시스템 구축을 완료했다. 이번 사업은 조달청 혁신제품 시범구매 제도를 활용해 추진됐으며, 사업비...",
+    "link": "https://www.ekn.kr/web/view.php?key=20270101029150463",
     "pubDate": "2027-01-01",
     "biz_word": false
    },
    {
-    "code": "952337",
-    "name": "(주)서진시스템",
-    "title": "스마트폰 관련 기업 빅데이터 19.58% 급증…삼성전자 24% 상승",
-    "description": "6위부터 10위까지는 나무가, 서진시스템, 제이앤티씨, KH바텍, 시노펙스 순이었다. 이어 동운아나텍, PS일렉트로닉스, 아모텍, 자화전자, 디케이티가 11위부터 15위까지 차지했다. 16위 인탑스, 17위 켐트로닉스...",
-    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519002",
-    "pubDate": "2026-12-30",
-    "biz_word": false
-   },
-   {
-    "code": "954500",
-    "name": "(주)일진",
-    "title": "부영그룹, 전국 입주민·교육기관에 달력 배포",
-    "description": "양력과 음력, 기념일, 24절기뿐만 아니라 일진(日辰)까지 표기해 세시풍속을 챙기는 어르신부터 젊은 층까지 두루 활용할 수 있도록 구성했다. 부영그룹 관계자는 \"매년 새 달력을 걸며 한 해를 계획하듯, 입주민...",
-    "link": "https://www.cnbnews.com/news/articleView.html?idxno=1031006",
-    "pubDate": "2026-12-31",
-    "biz_word": false
-   },
-   {
-    "code": "989642",
-    "name": "삼성전자㈜-생산기술연구소_ERP",
-    "title": "삼성 SSAFY, 8년 만에 취업자 1만 명 돌파…피지컬 AI까지 교육",
-    "description": "삼성은 산업계 전반의 AI 전환에 발맞춰 교육 과정의 약 60%를 AI 교육에 배정하고 실습용 로봇 팔과... 수료식에는 김영훈 고용노동부 장관, 배현진 국민의힘 의원, 박승희 삼성전자 CR담당 사장과 수료생·가족 등...",
-    "link": "https://www.news1.kr/industry/general-industry/6401134",
-    "pubDate": "2026-12-29",
-    "biz_word": false
-   },
-   {
-    "code": "870663",
-    "name": "(주)로보티즈",
-    "title": "코스피, 배당락 부담 덜고 반도체 반등…5200선 회복",
-    "description": "이외에도 에코프로(7.60%), 주성엔지니어링(3.15%), 삼천당제약(20.29%), 보로노이(11.40%), 로보티즈(0.52%), 리노공업(2.33%)도 상승 마감했다. 반면 안랩은 전 거래일 대비 7.44% 하락한 37만9500원에 거래를 마쳤다....",
-    "link": "https://www.ziksir.com/news/articleView.html?idxno=158874",
-    "pubDate": "2026-12-29",
-    "biz_word": false
-   },
-   {
-    "code": "989815",
-    "name": "현대자동차(주)울산공장",
-    "title": "中 로봇 수출통제 본격화…K피지컬 AI 공급망 시험대 올라",
-    "description": "사진=LG전자 ◇삼성·LG·현대차 로봇 경쟁 본격화…핵심부품 내재화 속도 중국의 수출통제는 로봇을 미래 성장동력으로 육성하는 국내 대기업에도 새로운 변수다. 국내 주요 기업들은 내년 1월 미국 라스베이거스에서...",
-    "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331689",
-    "pubDate": "2026-12-29",
+    "code": "W001F3",
+    "name": "노바",
+    "title": "“남의 물건 팔아선 못 버틴다”…공장·광산 사들이는 종합상사들",
+    "description": "지난해 창립 49년 만에 처음으로 자동차 실내조명 부품업체 루치노바를 인수한 데 이어 두 번째 제조업체 인수다. 현대코퍼레이션은 과거 현대그룹에서 현대차의 자동차와 HD현대일렉트릭의 변압기를 해외에 팔아온...",
+    "link": "https://www.joongang.co.kr/article/25488322",
+    "pubDate": "2026-12-17",
     "biz_word": true
    },
    {
-    "code": "876523",
-    "name": "(주)ANI",
-    "title": "인공지능 다음은 신의 지능인가",
-    "description": "인공지능 전문가들은 일반적으로 인공지능을 능력에 따라 약인공지능(ANI), 범용인공지능(AGI), 초인공지능... 첫 번째 단계는 약인공지능(Artificial Narrow Intelligence·ANI)이다. 특정 분야에서 인간의 지적 능력을...",
-    "link": "https://www.ilyosisa.co.kr/news/article.html?no=259685",
-    "pubDate": "2026-12-20",
+    "code": "000CWX",
+    "name": "삼성리서치",
+    "title": "[출근길포인트]정부, 2030년까지 공적주택 119만가구 공급…재정 지원 강...",
+    "description": "메모리 반도체 시장의 초호황에 힘입어 상반기에 이어 최고 지급률을 유지한 반면, 스마트폰과 가전 등 디바이스경험(DX) 부문 주요 사업부는 상반기 대비 절반 수준으로 지급률이 낮아졌다. 삼성전자는 22일 사내망을...",
+    "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330962",
+    "pubDate": "2026-12-23",
     "biz_word": false
    },
    {
-    "code": "870663",
-    "name": "(주)로보티즈",
-    "title": "코스피, 1.16% 내린 5,177 마감…변동성에도 올해 22.9% 상승",
-    "description": "알테오젠(+0.85%), 에코프로비엠(+9.96%), 레인보우로보틱스(+2.97%), 에코프로(+7.34%), 주성엔지니어링(+1.00%), 삼천당제약(+12.02%), 보로노이(-3.62%), 안랩(+0.92%), 로보티즈(+0.17%), 리노공업(+1.52%), HLB(+2.90%) 등을...",
-    "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=270219",
+    "code": "W04GLO",
+    "name": "(주)필에너지",
+    "title": "'발견'은 알고리즘, '확인'은 공연장…J-팝 10년의 현재진행형 '스포티파...",
+    "description": "이어 R&B 보컬리스트 요시(Yo-Sea)가 합류해 '필 미싱(Feel Missing)'과 '플라워(Flower)'에 매끄러운 솔의 질감을... '너무 좋아서 소멸할 것 같다'는 유쾌한 과장과 축제 같은 에너지가 무대 위 불꽃 연출과 맞물려 공연장을...",
+    "link": "https://www.newsis.com/view/NISX20261221_0003916662",
+    "pubDate": "2026-12-21",
+    "biz_word": false
+   }
+  ],
+  "list_type": [
+   {
+    "code": "0003V9",
+    "name": "(주)에이치엔티",
+    "title": "삼성전자, CES서 'C랩 전시관' 운영…\"글로벌 성장기회\"",
+    "description": "이외에 리보디스, 랜식, 컨피그인텔리전스, 마이다스에이치엔티, 스콘에이아이, 엑사리온 등이 참가한다. 한편 삼성전자는 C랩을 통해 사내벤처와 사외 스타트업 총 1000개를 발굴·육성하며 이들의 성장과 국내 창업...",
+    "link": "https://daily.hankooki.com/news/articleView.html?idxno=1439537",
+    "pubDate": "2026-12-29",
+    "biz_word": false
+   },
+   {
+    "code": "W05C0F",
+    "name": "현대모비스",
+    "title": "마스오토, 자율주행 화물운송 연간 반복매출 42억원 넘어",
+    "description": "마스오토의 미국 매출 약 60%는 한국 기업의 수출 물류 자동화를 위한 ‘팀 코리아(Team Korea)’ 물량에서, 40... 현대모비스·롯데글로벌로지스·LX판토스·현대글로비스 등이 참여해 미 대륙을 동서로 횡단하는 왕복 약 7000...",
+    "link": "https://www.mk.co.kr/article/12243978",
+    "pubDate": "2026-12-28",
+    "biz_word": false
+   },
+   {
+    "code": "924088",
+    "name": "엘지이노텍(주)_ERP",
+    "title": "미리보는 ‘CES 2027’ 키워드…휴머노이드·AI 메모리·AI 안경",
+    "description": "삼성전자와 LG전자가 다음 달 미국 라스베이거스에서 휴머노이드(인간형 로봇)로 맞붙는다. 삼성전자는... LG이노텍은 카메라·레이더·라이다 데이터를 한데 모아 처리하는 자율주행용 센서 통합 모듈(SAM)을 처음...",
+    "link": "https://www.ekn.kr/web/view.php?key=20261229022519069",
+    "pubDate": "2026-12-29",
+    "biz_word": false
+   },
+   {
+    "code": "953471",
+    "name": "(주)티에스이",
+    "title": "대구시, 민선 9기 6개월 만에 9747억 투자유치",
+    "description": "투자유치 기업은 이수페타시스, 티에스이, 대동, 신세계사이먼 등 4개사다. 이수페타시스는 지난 11월... 반도체 검사장비 기업 티에스이는 300억원을 들여 반도체 검사 디자인센터를 구축하고 2030년까지 연구인력...",
+    "link": "https://www.sidae.com/article/2026122713385214091",
+    "pubDate": "2026-12-27",
+    "biz_word": true
+   },
+   {
+    "code": "870571",
+    "name": "(주)선익시스템_ERP",
+    "title": "중견련, 사회복지공동모금회에 1.3억 규모 기부금품 전달",
+    "description": "기부에 앞서 샘표식품, 이랜텍, 풍전비철, 한국카본, 네패스, 태양금속공업, 서원인텍, 에프에스티, 선익시스템, 이트너스, 에스피지, SIMPAC 등 12개 회원사는 기부금품을 조성했다. 이 물품들은 전국 각지의 어려운...",
+    "link": "http://www.srtimes.kr/news/articleView.html?idxno=221223",
+    "pubDate": "2026-12-24",
+    "biz_word": false
+   },
+   {
+    "code": "989640",
+    "name": "삼성전자㈜-생산기술연구소_ERP",
+    "title": "[마감] 삼성SDS, 로봇 플랫폼 공개 기대…두나무 투자 부담은 변수",
+    "description": "삼성에스디에스(SDS)는 로봇 플랫폼과 사이버보안 사업 기대감에 장 초반 6% 넘게 급등했지만, 투자처인... 삼성전자는 2.76% 내린 17만6000원, SK하이닉스는 2.85% 하락한 112만4000원에 거래를 마쳤다. SK스퀘어(-3.25...",
+    "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899993",
     "pubDate": "2026-12-30",
+    "biz_word": true
+   },
+   {
+    "code": "989816",
+    "name": "현대트랜시스(주)_ERP",
+    "title": "현대차그룹, 임원 232명 승진·선임…기술 경쟁력 강화·미래사업 가속",
+    "description": "현대차·기아와 현대모비스, 현대위아, 현대트랜시스, 현대케피코 등 완성차·부품사 신규 임원 117명... 현대오토에버 신임 대표이사로 삼성SDS에서 제조·스마트팩토리와 생성형 AI 사업을 이끌어 온 신계영 부사장을...",
+    "link": "https://www.g-enews.com/view.php?ud=202612171345185427112616b072_1",
+    "pubDate": "2026-12-17",
     "biz_word": false
    },
    {
-    "code": "001V1M",
-    "name": "재현",
-    "title": "'데뷔 D-4' 원더어택, 8인 8색 콘셉트 필름으로 눈도장",
-    "description": "원더어택(강산, 로익, 시도, 요한, 재현, 재하, 연준, 준일)은 지난 28일부터 31일까지 공식 SNS를 통해 여덟... 또한 재현은 깊이 있는 눈빛으로 차분한 매력을 강조했고, 재하는 오렌지색 아우터를 활용한 편안한...",
-    "link": "http://www.celuvmedia.com/article.php?aid=1798683165533581007",
+    "code": "871712",
+    "name": "현대자동차(주)울산공장",
+    "title": "[신년기획 / 로봇, 첫 출근 ①] 공장으로 간 휴머노이드, 첫 업무는 '부...",
+    "description": "삼성·LG·현대차의 로봇 사업을 구매 기업과 현장 작업자의 눈으로 살펴보고, 휴머노이드가 생산 현장에 자리 잡기 위한 조건을 짚는다. /편집자 주 \"로봇이 제조현장에 투입된다. 그리고 사람이 하던 노동을 로봇이...",
+    "link": "https://www.seoulfn.com/news/articleView.html?idxno=647306",
     "pubDate": "2026-12-31",
-    "biz_word": false
+    "biz_word": true
    },
    {
-    "code": "876049",
-    "name": "기가비스(주)",
-    "title": "[특징주] SFA반도체, AI·HBM 후공정 수요 확대 기대감에 19%대 급등",
-    "description": "반도체 장비 테마 역시 전체 17위(평균 +1.97%)에 올라 세미티에스(+12.78%), 미래산업(+12.69%), 기가비스(+10.08%), 엑시콘(+9.03%), 티에프이(+8.86%) 등이 동반 상승 중이다. 시장 전반에서는 코스닥 지수가 약세를 보이는...",
-    "link": "https://www.widedaily.com/news/articleView.html?idxno=306498",
-    "pubDate": "2026-12-16",
+    "code": "924088",
+    "name": "엘지이노텍(주)_ERP",
+    "title": "구미 투자유치 첫 5조 원 돌파…관건은 실제 투자",
+    "description": "반도체와 방위산업에 이어 인공지능(AI), 로봇 등 미래 첨단산업으로 투자 영역을 넓힌 결과다. 다만... 구미시는 또 한화시스템과 LIG D&A의 공장 진입로 문제, LG이노텍의 주차장 확보, SK실트론 인근 절개지 정비...",
+    "link": "https://www.idaegu.com/news/articleView.html?idxno=668086",
+    "pubDate": "2026-12-30",
+    "biz_word": true
+   },
+   {
+    "code": "877067",
+    "name": "에스텍",
+    "title": "삼성전기 밀리자 전자장비 흔들…액스비스·지에프아이 나홀로 '고공행...",
+    "description": "메가터치와 스퀘어텍, 에스텍 등도 관련 부품·장비 시장에서 사업을 이어가고 있다. 업종 흐름은 AI 서버용 고부가 부품 수요와 반도체·디스플레이 고객사의 설비투자 회복 여부에 좌우될 전망이다. 2차전지 업황 개선과...",
+    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514326",
+    "pubDate": "2026-12-15",
     "biz_word": false
    },
    {
     "code": "989856",
     "name": "(주)원익아이피에스-진위FPD내자_ERP",
-    "title": "넥스트레이드, 내년 거래종목 598→630개 확대 … 카카오·두산로보틱스...",
-    "description": "코스닥 상장 종목 중에서는 원익IPS, 원익홀딩스, 주성엔지니어링, 제주반도체, 하나마이크론, 테크윙, HPSP, 파두 등 48개 종목이 추가됐다. 반면 코스피 상장 종목 중에서는 신풍제약, SK아이이테크놀로지, 금호타이어...",
-    "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450175.html",
-    "pubDate": "2026-12-24",
-    "biz_word": false
-   },
-   {
-    "code": "989752",
-    "name": "엘지전자디지털어플라이언스연구소_ERP",
-    "title": "[더밸류 브리핑] 오늘의 운용사 소식...삼성자산운용·한화자산운용·NH...",
-    "description": "폭넓게 투자한다. 휴머노이드 개발과 제조 현장 적용을 주도하는 삼성전자·LG전자를 비롯해, 휴머노이드... 다만 자금 조달 여건, 데이터센터 건설과 전력 공급, 보안 등 AI를 실제 설비와 서비스로 구현하는 과정의...",
-    "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204467",
-    "pubDate": "2026-12-16",
-    "biz_word": false
-   },
-   {
-    "code": "950853",
-    "name": "(주)퓨런티어",
-    "title": "[오전시황] 코스피 5,000선 회복, 상한가 7종목...외국인 9거래일째 순매...",
-    "description": "코스닥에서는 스마트레이더시스템 3705원, 퓨런티어 6070원, 코츠테크놀로지 1만1570원, 루멘스바이오스... 스마트레이더시스템과 퓨런티어 등 자율주행 관련주가 올랐다. 루멘스바이오스는 자회사와 함께...",
-    "link": "https://www.junggi.co.kr/news/articleView.html?idxno=38923",
-    "pubDate": "2026-12-16",
-    "biz_word": false
-   },
-   {
-    "code": "0003V9",
-    "name": "(주)에이치엔티",
-    "title": "삼성전자, CES 2027서 C랩 스타트업 15곳 지원···글로벌 진출 발판 마...",
-    "description": "이외에도 컨피그인텔리전스, 마이다스에이치엔티, 엑사리온, 에임즈, 리소리우스, 더디멘션컴퍼니 등이 삼성전자와 기술검증을 진행했다. 웨어러블 로봇 기업 리보디스는 무릎 움직임을 보조하는 의복형 로봇...",
-    "link": "https://www.smartbizn.com/news/articleView.html?idxno=163693",
+    "title": "코스닥 '급등'...알테오젠·삼천당제약·펩트론·클로봇 '점프'",
+    "description": "반도체 소부장주 가운데 주성엔지니어링(2.57%), 리노공업(1.94%), 심텍(1.73%), 이오테크닉스(1.21%), 원익IPS(1.01%) 등이 상승했다. 또 HPSP(0.86%), ISC(1.78%), 티씨케이(1.23%), 티에스이(9.91%) 등도 올랐다. 반면...",
+    "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=174411",
     "pubDate": "2026-12-29",
-    "biz_word": false
+    "biz_word": true
    },
    {
-    "code": "W01YCA",
-    "name": "(주)피엔티",
-    "title": "[이넷뉴스 브랜드평판] 삼성SDI, 2차전지 상장기업 12월 1위···LG에너지...",
-    "description": "HT로보틱스, 피엔티, SK아이이테크놀로지, 솔브레인, 미래컴퍼니, 애경케미칼, 엠케이전자, 하나기술... HT로보틱스, 피엔티, SK아이이테크놀로지, 솔브레인, 미래컴퍼니, 애경케미칼, 엠케이전자, 하나기술...",
-    "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=57592",
-    "pubDate": "2026-12-18",
-    "biz_word": false
-   },
-   {
-    "code": "922001",
-    "name": "(주)필옵틱스",
-    "title": "배당락 악재 쯤이야… 삼성전기·LG이노텍 뚫고 나온 반등 탄력",
-    "description": "필옵틱스와 펨트론, 펨트론과 함께 검사·공정 장비 분야에 속하는 자비스, 태성, 와이제이링크, 엔시스 등도 상승 흐름에 동참하고 있다. 전자부품과 소재 분야에서는 삼화전자, 아모텍, 동일기연, 광전자, 옵트론텍...",
-    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518653",
-    "pubDate": "2026-12-29",
-    "biz_word": false
-   },
-   {
-    "code": "879372",
-    "name": "(주)한빛레이저",
-    "title": "대덕 딥테크·지역 자본 '의기투합'···\"테크기업 성장판 넓히자\"",
-    "description": "(왼쪽부터) 이동열 하나은행 충청하나그룹 대표부행장, 유승교 위드텍 대표, 김정묵 한빛레이저 대표, 박성용 ETRI홀딩스 대표, 신동현 미래과학기술지주 대표, 윤기동 한국과학기술지주(KST) 부대표. [사진=이유진 기자]...",
-    "link": "http://www.hellodd.com/news/articleView.html?idxno=114238",
+    "code": "873829",
+    "name": "(주)자비스",
+    "title": "카카오 컨소시엄, 카카오톡 기반 AI 서비스 '톡톡박사' 공개",
+    "description": "코레일 제휴로 KTX 열차 조회부터 승차권 예매까지 원스톱으로 이어지며, 루닛(건강 상담·의약품 정보·의료 이용 안내), 자비스앤빌런즈 삼쩜삼(연말정산·세금 환급 안내), 원더풀플랫폼(시니어 맞춤형 퀴즈 기반...",
+    "link": "https://www.globale.co.kr/news/articleView.html?idxno=42250",
     "pubDate": "2026-12-14",
+    "biz_word": true
+   },
+   {
+    "code": "989508",
+    "name": "삼성에스디아이(주)_ERP",
+    "title": "외환위기 30년, 끝짜리 ‘7’은 정점 ‘8’은 시련…경제 궤적 ,이번에도...",
+    "description": "산업연구원은 지난해 2월 보고서에서 로봇과 전기차, 배터리, 자율주행 모두 중국이 한국을 앞선다고... 전기차 배터리의 경우 중국 업체들이 세계 시장의 70% 이상을 차지했고, 국내 3사(LG에너지솔루션·삼성SDI·SK온)...",
+    "link": "https://biz.heraldcorp.com/article/10985827?ref=naver",
+    "pubDate": "2027-01-01",
     "biz_word": false
    },
    {
-    "code": "989871",
-    "name": "(주)코세스_ERP",
-    "title": "비나텍·한선엔지니어링·두산퓨얼셀 뜀박질…연료전지 밸류체인 매수세...",
-    "description": "다만 서진시스템과 비에이치아이, 일진파워, SK이터닉스, 코세스는 약세를 보이고 있다. 서진시스템은... 코세스 역시 하락세다. SOFC 산업의 성장 가능성은 AI 데이터센터뿐 아니라 산업용 전력과 분산형 발전 수요...",
-    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515266",
-    "pubDate": "2026-12-17",
-    "biz_word": false
-   },
-   {
-    "code": "329080",
-    "name": "(주)제이에스",
-    "title": "[바이오스냅] 삼성바이오에피스, 노사문화대상 장관상 수상",
-    "description": "산업통상부가 지원하는 '바이오데이터산업 전문인력양성' 사업의 일환으로 갤럭스, 마크로젠, 바이오넥서스, 바이오바이츠, 제이에스링크, 히츠 등 6개 사가 참여해 대학과 산학 프로젝트 추진 방안을 논의했다.",
-    "link": "https://www.yna.co.kr/view/AKR20261224024200017?input=1195m",
-    "pubDate": "2026-12-24",
-    "biz_word": false
-   },
-   {
-    "code": "870663",
-    "name": "(주)로보티즈",
-    "title": "반도체株 약세에 코스피 5200선 아래로⋯코스닥은 상승 전환",
-    "description": "시가총액 상위종목 중에선 레인보우로보틱스(2.33%), 에코프로비엠(3.29%), 에코프로(0.88%), 삼천당제약(6.64%), 안랩(10.34%), 로보티즈(8.47%) 등이 강세다. 반면 알테오젠(-0.68%), 주성엔지니어링(-2.68%), 리노공업(-1....",
-    "link": "https://www.etoday.co.kr/news/view/2665824",
+    "code": "989857",
+    "name": "(주)원익아이피에스SMC내자_ERP",
+    "title": "코스피 주춤하는 사이 고개 드는 코스닥…연말연초 반등 기대감",
+    "description": "반도체 관련 종목인 주성엔지니어링(-18.24%), 심텍(-11.66%), 원익IPS(-6.50%) 등도 약세를 나타냈다. 이달 코스닥 전체 1833개 종목 가운데 1011개(55.16%) 종목의 주가가 상승했으나 업종과 종목별 온도 차는 여전히 컸다....",
+    "link": "https://www.etoday.co.kr/news/view/2665969",
     "pubDate": "2026-12-28",
     "biz_word": false
    },
    {
     "code": "870803",
     "name": "성우테크론",
-    "title": "예스티 17% 육박 '점프'… 반도체 장비株 랠리 시동 거나",
-    "description": "환경설비와 반도체 공정 관련 기업 가운데서는 지앤비에스 에코와 성우테크론, 이노테크, 넥스틴이 오름세를 나타낸다. 미래산업은 보합권에서 움직이고 있다. 하락 종목도 적지 않다. 워트와 제이스로보틱스, 로보스타...",
-    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515204",
-    "pubDate": "2026-12-17",
-    "biz_word": false
-   },
-   {
-    "code": "989874",
-    "name": "(주)이오테크닉스_ERP",
-    "title": "[마감시황] 코스피, 올해 마지막 거래일 1.16% 하락 5177.80···연간으로...",
-    "description": "반도체 소부장(소재·부품·장비) 종목인 주성엔지니어링(1.0%), 리노공업(0.52%), 심텍(-1.49%), 이오테크닉스(0.68%) 등은 등락이 엇갈렸다. 이날 유가증권시장과 코스닥시장 거래대금은 각각 10조5997억원...",
-    "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751991",
-    "pubDate": "2026-12-30",
-    "biz_word": false
-   },
-   {
-    "code": "989816",
-    "name": "현대트랜시스(주)_ERP",
-    "title": "승진 늘린 현대차그룹…AI·보안 분야는 삼성SDS 출신 인재 영입(종합)",
-    "description": "완성차(현대차·기아)와 부품그룹사(현대모비스·현대위아·현대트랜시스·현대케피코)에서는 신규 임원... 현대오토에버 신임 대표로 영입된 신 부사장은 삼성SDS에서 제조·스마트팩토리 및 생성형 AI 사업을 총괄하며...",
-    "link": "https://www.yna.co.kr/view/AKR20261217066851003?input=1195m",
-    "pubDate": "2026-12-17",
-    "biz_word": false
-   },
-   {
-    "code": "951264",
-    "name": "와이제이링크(주)",
-    "title": "[특징주] 스피어, 스페이스X AI 인프라 투자 확대 기대·우주항공 강세...",
-    "description": "같은 시각 네이버 증권 테마 분류 기준 스페이스X(SpaceX) 테마는 전체 264개 테마 가운데 등락률 6위(평균 +6.03%)에 올랐으며 에이치브이엠(+14.80%), 센서뷰(+9.01%), 와이제이링크(+6.75%), 켄코아에어로스페이스(+6.74...",
-    "link": "https://www.widedaily.com/news/articleView.html?idxno=307019",
-    "pubDate": "2026-12-29",
+    "title": "AI·HBM 투자 확대에 반도체 장비주 요동… SFA반도체 매수 유입 봇물",
+    "description": "반면 레이저쎌과 한화비전, AP시스템, 티이엠씨씨엔에스, 탑엔지니어링, 프로이천, 티씨케이, 저스템, 포인트엔지니어링, 성우테크론, 이노테크, 씨피시스템, 서플러스글로벌, 지앤비에스 에코, 제이티, 에이팩트...",
+    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514738",
+    "pubDate": "2026-12-16",
     "biz_word": true
    },
    {
-    "code": "981262",
-    "name": "㈜레인보우로보틱스",
-    "title": "코스피, 美 지정학적 악재에도 1%대 반등…5200선 바짝",
-    "description": "보로노이(+6.65%)와 안랩(+6.34%)이 6%대 강세를 보이는 가운데 삼천당제약(+4.54%), 주성엔지니어링(+3.52%), 에코프로비엠(+3.31%), 에코프로(+2.92%), 심텍(+2.84%), 알테오젠(+2.07%), 레인보우로보틱스(+0.19%) 등이 오르고...",
-    "link": "https://www.greened.kr/news/articleView.html?idxno=358860",
-    "pubDate": "2026-12-29",
+    "code": "989880",
+    "name": "(주)케이씨텍_ERP",
+    "title": "中 반도체 옥죄는 美…삼성·SK 반사이익 기대, 장비업계는 韓 증설 주목",
+    "description": "지난달 12일부터 이달 17일까지 에스티아이와 케이씨텍, 테스, 미래컴퍼니 등 4개 업체가 삼성전자와 SK하이닉스와 체결했다고 공시한 국내 반도체 제조장비 공급계약은 확인된 6건만 약 2035억원에 달한다. 특히...",
+    "link": "https://www.dailian.co.kr/news/view/1730426/?sc=Naver",
+    "pubDate": "2026-12-22",
+    "biz_word": true
+   },
+   {
+    "code": "J53553",
+    "name": "원텍(주)",
+    "title": "광고가 아니라 작품이네…에스파·리센느·소지섭 내세운 제약·바이오...",
+    "description": "레이저·에너지 기반 메디컬 솔루션 기업 원텍은 걸그룹 에스파의 카리나, 제작사 돌고래유괴단과 협업한 ‘올리지오’ 브랜드 캠페인 ‘EVERYDAY GODDESS’로 폭발적인 반응을 이끌어냈다. 비너스의 사라진 팔을 소재로...",
+    "link": "https://biz.heraldcorp.com/article/10979681?ref=naver",
+    "pubDate": "2026-12-25",
+    "biz_word": false
+   },
+   {
+    "code": "W05C0F",
+    "name": "현대모비스",
+    "title": "[현대차그룹 역할추적]① 정의선 미래산업 투자·장재훈 새만금 금융협...",
+    "description": "무뇨스 현대차 대표이사 사장 등 주요 경영진도 함께했다. 정 회장은 한성숙 국무총리 등과 공장 생산라인... 정 회장은 현대차그룹 회장과 현대자동차·현대모비스 대표이사, 기아 사내이사를 겸직하고 있다....",
+    "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086780",
+    "pubDate": "2026-12-14",
+    "biz_word": true
+   },
+   {
+    "code": "876590",
+    "name": "(주)유진로봇",
+    "title": "유안타증권 \"산타랠리, 코스피보다는 코스닥 주목\"",
+    "description": "올해 12월에도 개인 순매수 강도가 높은 종목으로는 지니언스, 유진로봇, 한국피아이엠 등이 꼽혔습니다. 신 연구원은 개인 순매수가 집중된 종목에서 \"연말 매도 요인이 해소된 후 되돌림이 나타나는 것으로...",
+    "link": "https://biz.sbs.co.kr/article_hub/20000354280?division=NAVER",
+    "pubDate": "2026-12-22",
+    "biz_word": false
+   },
+   {
+    "code": "J53553",
+    "name": "원텍(주)",
+    "title": "장비 넘어 에스테틱 생태계로…클래시스·파마리서치 '날개'",
+    "description": "미용·바이오 소재 분야에서는 바이오플러스와 삼양바이오팜, 한스바이오메드, 엘앤씨바이오, 원바이오젠, 티앤엘, 제테마, 하이로닉, 원텍, 라메디텍, 아스테라시스 등이 관련 종목으로 분류된다. 동방메디컬과...",
+    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513733",
+    "pubDate": "2026-12-14",
+    "biz_word": false
+   },
+   {
+    "code": "876590",
+    "name": "(주)유진로봇",
+    "title": "넥스트칩·퓨런티어 주가 덩실덩실… ADAS 밸류체인 상승탄력 이어질까",
+    "description": "아우토크립트, 유진로봇, 라닉스 등은 내림세를 나타내고 있다. LG이노텍과 삼보모터스는 보합세다. 자율주행차 업종의 향후 흐름은 글로벌 완성차 업체의 ADAS 채택 확대와 로보택시 사업 진전, 센서·반도체...",
+    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514791",
+    "pubDate": "2026-12-16",
     "biz_word": false
    },
    {
     "code": "876405",
     "name": "(주)원익아이피에스_ERP(구:테라세미콘)",
-    "title": "AI 반도체 투자 다시 살아나나…노광·식각·검사장비주 일제히 '점프'",
-    "description": "삼성전자와 SK하이닉스의 생산시설 투자 및 공정 전환 계획이 구체화할 경우 원익IPS와 주성엔지니어링, 테스 등 증착·공정 장비 업체들이 관련 기업으로 거론된다. 다만 미국 장비주의 하루 주가 상승만으로 국내...",
-    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518544",
-    "pubDate": "2026-12-29",
-    "biz_word": true
-   },
-   {
-    "code": "001S0C",
-    "name": "현대자동차",
-    "title": "대표이사 자사주 평가액 30.2%↑...삼성 노태문 144억·SK 곽노정 91억",
-    "description": "이밖에 자사주 보유 평가액 상위 오너일가로는 구광모 LG 회장(2조7천130억원), 정의선 현대자동차 회장(1조8천280억원), 서경배 아모레퍼시픽홀딩스 회장(1조2천468억원), 정기선 HD현대 회장(1조1천877억원), 조현준...",
-    "link": "http://www.efnews.co.kr/news/articleView.html?idxno=135171",
-    "pubDate": "2026-12-30",
+    "title": "넥스트레이드, 내년 1분기 정기변경 실시...카카오 편입·신풍제약 편출",
+    "description": "새로 편입된 기업으로는 카카오와 대한항공, LG씨앤에스, 주성엔지니어링, HPSP, 원익IPS 등 90곳이다. 편출되는 기업은 가온전선, 롯데렌탈, 아시아나항공, 코리아써키트, 금호타이어, 로보티즈, 삼현, 에스피지...",
+    "link": "https://daily.hankooki.com/news/articleView.html?idxno=1438899",
+    "pubDate": "2026-12-24",
     "biz_word": false
    },
    {
-    "code": "873829",
-    "name": "(주)자비스",
-    "title": "AI 서버·전장 수요 기대에도 매물 부담…전자부품주 '휘청'",
-    "description": "전자장비와 생산 자동화 분야에서는 태성, 필옵틱스, 펨트론, 고영, 쎄크, 자비스, 엔시스, 에이프로, 와이제이링크 등이 거래됐다. 반도체와 전자부품 생산공정에 필요한 검사·측정 장비를 공급하는 기업들로, 고객사의...",
-    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517436",
-    "pubDate": "2026-12-23",
+    "code": "989880",
+    "name": "(주)케이씨텍_ERP",
+    "title": "[특징주] 프로텍, 반도체 장비 테마 매수세 유입에 급등...후공정 패키지...",
+    "description": "테마 내에서 프로텍이 두 자릿수 상승률을 기록하는 가운데 엑시콘(10.53%), 원익IPS(8.99%), 테스(8.81%), 케이씨텍(8.72%), 제우스(8.58%), 예스티(8.19%) 등 주요 반도체 장비 관련주도 동반 강세를 나타내고 있다. 국내 반도체...",
+    "link": "https://www.widedaily.com/news/articleView.html?idxno=306561",
+    "pubDate": "2026-12-17",
     "biz_word": false
    },
    {
-    "code": "879965",
-    "name": "(주)피토",
-    "title": "한미사이언스, '아데시·텐텐맛 멀티비타민' 해외 정품 보호체계 확보",
-    "description": "인증 대상은 블랙 펄 PDRN 네오 세럼, 베리 펄 바쿠치올 네오 크림, PLA 리프팅 세럼, 펩타이드 넥앤아이 크림, 피토 글로우 앰플 등 5종이다. 텐텐맛 멀티비타민은 한미약품의 대표 어린이 영양제 '텐텐'의 맛을 구현한...",
-    "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634131",
-    "pubDate": "2026-12-29",
-    "biz_word": false
-   },
-   {
-    "code": "989751",
-    "name": "엘지전자(주)생산기술원(평택)_ERP",
-    "title": "[재계투데이] 삼성전자, CES 2027서 C랩 스타트업 지원外",
-    "description": "나노포지에이아이는 AI와 로봇을 활용한 신소재 설계·합성 자동화 시스템을, 랜식은 혈당과 생활... ◆ LG전자, 북미·유럽 생활가전 평가 잇단 1위 LG전자의 세탁·주방가전이 북미와 유럽 주요 소비자 평가 매체에서...",
-    "link": "https://news.dealsitetv.com/articles/180652",
-    "pubDate": "2026-12-29",
-    "biz_word": false
-   },
-   {
-    "code": "329080",
-    "name": "(주)제이에스",
-    "title": "美 반도체 수출통제에 아시아 증시 희비…日·대만 하락, 코스피 반등",
-    "description": "유니온머티리얼과 LS에코에너지(29.80%), 유니온(29.87%), 제이에스링크가 상한가로 거래를 마쳤다. 현대비앤지스틸(17.97%), 노바텍(9.37%), 고려아연(9.18%) 등도 강세를 보였다. 미·중 기술 패권 경쟁이 반도체를 넘어 핵심...",
-    "link": "https://www.newstopkorea.com/ko-kr/articles/49933",
-    "pubDate": "2026-12-23",
+    "code": "W02DSN",
+    "name": "(주)온-ERP",
+    "title": "California Extreme Weather",
+    "description": "California Extreme Weather Neil Smith stands next to his damaged RV, which flipped over during a storm while he was inside, on Thursday, Dec. 31, 2026, in Altadena, Calif. (AP Photo/Eugene...",
+    "link": "https://n.news.naver.com/mnews/article/077/0007281432?sid=104",
+    "pubDate": "2027-01-01",
     "biz_word": false
    },
    {
     "code": "989857",
     "name": "(주)원익아이피에스SMC내자_ERP",
-    "title": "[코스닥 외국인] 서진시스템 에코프로 집중 매수…안랩 테스 대거 팔았...",
-    "description": "이와 함께 피에스케이홀딩스와 원익IPS, 하나마이크론, 이오테크닉스 등 반도체 장비·후공정 관련 기업도 외국인 순매도 상위권에 포함됐다. 다우데이타와 에스에이엠티, 인텔리안테크, 엘티씨, 빅웨이브로보틱스, 와이씨...",
-    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518856",
-    "pubDate": "2026-12-29",
+    "title": "[마감시황] 미·중 반도체 전운과 개인 2.1조 '팔자'에 코스피 2% 급락 5...",
+    "description": "주성엔지니어링이 5,700원(-4.01%) 하락한 136,300원으로 가장 크게 밀렸고, 심텍(-2,600원, -2.57%, 종가 9만 8,500원), 리노공업(-900원, -1.71%, 종가 5만 1,600원), 원익IPS(-1,100원, -1.57%, 종가 6만 9,000원), 이오테크닉스(-4,000원, -1....",
+    "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284789",
+    "pubDate": "2026-12-28",
     "biz_word": false
    },
    {
     "code": "329080",
     "name": "(주)제이에스",
-    "title": "AI가 암 진단하고 희귀질환 찾는다…의료AI 시장 커진다",
-    "description": "제이에스링크와 로킷헬스케어, 드림씨아이에스, 씨어스, 뉴로핏, 아크릴 역시 오름세다. 이들 기업은 진단 서비스와 의료기기, 임상시험 지원, 의료 데이터 및 AI 솔루션 등 사업 영역이 서로 다르다. 의료AI라는 공통 테마...",
-    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518230",
+    "title": "[특징주] 쓰리빌리언, 의료AI 테마 매수세 유입에 급등…희귀질환 유전...",
+    "description": "같은 시각 네이버 증권 테마 분류 기준 의료AI 테마는 전체 264개 테마 가운데 등락률 5위(평균 +5.18%)에 올랐으며 드림씨아이에스(22.86%), 노을(14.24%), 엔젠바이오(14.23%), 로킷헬스케어(12.90%), 제이에스링크(10.40%), 루닛...",
+    "link": "https://www.widedaily.com/news/articleView.html?idxno=306953",
     "pubDate": "2026-12-28",
     "biz_word": false
    },
    {
-    "code": "873829",
-    "name": "(주)자비스",
-    "title": "모두의 AI 15일 무료 시작…KTX 예매, 공공증명서 발급 등 가능",
-    "description": "의료 기업 루닛의 건강 상담, 세무 서비스 업체 자비스앤빌런즈의 세금 환급 안내, 중장년 일자리 플랫폼 원더풀플랫폼의 두뇌 건강 관리도 톡톡박사에서 제공된다. 카카오는 연말정산 서류를 항목별로 정리하고 세금...",
-    "link": "https://www.wikitree.co.kr/articles/1183186",
-    "pubDate": "2026-12-14",
-    "biz_word": false
+    "code": "954500",
+    "name": "(주)일진",
+    "title": "[건설소식] IPARK현대산업개발·현대건설·부영그룹",
+    "description": "양력과 음력, 기념일, 24절기와 함께 일진(日辰)도 표기해 다양한 세대가 활용할 수 있도록 구성했다. 부영그룹 관계자는 \"매년 새 달력을 걸며 한 해를 계획하듯, 입주민 여러분의 앞날이 평안하고 풍요롭기를 바란다...",
+    "link": "https://sports.hankooki.com/news/articleView.html?idxno=6946221",
+    "pubDate": "2026-12-31",
+    "biz_word": true
    },
    {
-    "code": "876190",
-    "name": "(주)테스",
-    "title": "용인특례시, 중소기업 키우고 골목상권 살린다",
-    "description": "지난 10월 개최한 일자리박람회에서는 반도체 산업관을 신설해 ㈜테스, 주성엔지니어링㈜ 등 반도체 소재·부품·장비 기업 11개사의 참여를 이끌었다. 2027년에는 시비 4억1100만 원을 투입해 퇴직한 신중년(50~64세)의...",
-    "link": "https://www.metroseoul.co.kr/article/20261228500498",
-    "pubDate": "2026-12-28",
-    "biz_word": false
-   },
-   {
-    "code": "876405",
-    "name": "(주)원익아이피에스_ERP(구:테라세미콘)",
-    "title": "외인 '사자' 돌아섰는데...2조원 던진 개미, 코스피 2%대 하락 마감",
-    "description": "알테오젠, 이오테크닉스, 원익IPS, 리노공업은 1%대, 심텍은 2%대, 주성엔지니어링은 4%대 하락했다. 서울 외환시장에서 원/달러 환율은 전 거래일 대비 1.7원 오른 1335.8원에 주간 거래를 마쳤다.",
-    "link": "https://www.mt.co.kr/stock/2026/12/29/2026122815495659359",
-    "pubDate": "2026-12-28",
-    "biz_word": false
-   },
-   {
-    "code": "879419",
-    "name": "(주)그린광학_TA",
-    "title": "궤도 진입 속도 내는 K-스페이스…AP위성 꺾이지 않는 시선",
-    "description": "비츠로테크와 그린광학, 이녹스첨단소재, SFA도 약세권에 머문다. 덕산넵코어스와 서남, 덕산하이메탈, 이수페타시스 역시 매도 우위 흐름을 보인다. 알멕은 전일 대비 5.66% 내린 4만8300원에 거래되고 있다....",
-    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516622",
-    "pubDate": "2026-12-22",
+    "code": "989502",
+    "name": "삼성전기(주)_ERP",
+    "title": "올해 9000까지 오르던 코스피, 5177.80에 폐장 [fn마감시황]",
+    "description": "삼성전자우(-2.92%), SK스퀘어(-3.25%), 삼성전기(-3.58%), 삼성생명(-1.64%), 현대차(-0.16%) 등이 하락했다. 반면... 로봇주인 레인보우로보틱스(2.97%)와 로보티즈(0.17%)도 상승했다. 한편 국내 증시는 오는 31일부터...",
+    "link": "https://www.fnnews.com/news/202612301554195321",
+    "pubDate": "2026-12-30",
     "biz_word": false
    },
    {
     "code": "989816",
     "name": "현대트랜시스(주)_ERP",
-    "title": "현대차그룹, 임원 232명 인사 … 안정 속 기술·AI 미래사업 쇄신",
-    "description": "현대차·기아와 현대모비스·현대위아·현대트랜시스·현대케피코 등 완성차 및 부품 계열사로 범위를... 삼성SDS에서 제조·스마트팩토리와 생성형 AI 사업을 총괄한 경험을 바탕으로 현대차그룹 전반의 AX 전환과 AI...",
-    "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93961",
+    "title": "현대차그룹, 인사 통한 미래차 체질 개선…경영진·기술인재 동시 보강",
+    "description": "현대차·기아와 현대모비스·현대위아·현대트랜시스·현대케피코 등 주요 부품 계열사의 신규 임원 117명... 현대오토에버 신임 대표이사에는 삼성SDS에서 제조·스마트팩토리와 생성형 AI 사업을 총괄한 신계영 부사장을...",
+    "link": "https://www.press9.kr/news/articleView.html?idxno=90497",
+    "pubDate": "2026-12-21",
+    "biz_word": false
+   },
+   {
+    "code": "385988",
+    "name": "엔젯(주)",
+    "title": "[공시] 썸에이지·대성하이텍·에이엘로봇·애니메디솔루션 '거래정지 ...",
+    "description": "소수계좌 거래집중 종목은 네오사피엔스(0161M0), 엑시온그룹(069920), 파인테크닉스(106240), 세니젠(188260), 웹스(196700), 제이엘케이(322510), 포톤(208710), 이노진(344860), 지니너스(389030), 비트맥스(377030), 엔젯...",
+    "link": "https://www.newstnt.com/news/articleView.html?idxno=734278",
+    "pubDate": "2026-12-15",
+    "biz_word": true
+   },
+   {
+    "code": "870663",
+    "name": "(주)로보티즈",
+    "title": "[마감시황] 코스피 연간 22.87% 상승 마무리… 코스닥은 15.81% 하락",
+    "description": "삼천당제약(12.02%), 에코프로비엠(9.96%), 에코프로(7.34%)가 크게 올랐고 레인보우로보틱스(2.97%), 리노공업(1.52%), 주성엔지니어링(1.00%), 안랩(0.92%), 알테오젠(0.85%), 로보티즈(0.17%)도 올랐다. 보로노이는 3....",
+    "link": "https://www.joongangenews.com/news/articleView.html?idxno=574347",
+    "pubDate": "2026-12-30",
+    "biz_word": false
+   },
+   {
+    "code": "989864",
+    "name": "(주)프로텍-PS",
+    "title": "[특징주] 예스티, 반도체 장비 매수세 유입에 급등...고압 어닐링·가압...",
+    "description": "같은 시각 네이버 증권 테마 분류 기준 LED장비 테마는 전체 263개 테마 중 등락률 6위에 오르며 평균 3.63% 상승하고 있으며, 프로텍(10.97%), 티씨케이(6.50%), 이오테크닉스(4.87%), 티에스이(4.13%) 등이 동반 강세를 나타내고...",
+    "link": "https://www.widedaily.com/news/articleView.html?idxno=306569",
     "pubDate": "2026-12-17",
     "biz_word": false
    },
    {
-    "code": "981262",
-    "name": "㈜레인보우로보틱스",
-    "title": "코스피, '마지막 거래일' 휘청 5,100선 밀려…삼전·닉스 3%대 하락",
-    "description": "알테오젠(1.64%), 레인보우로보틱스(2.97%), 삼천당제약(3.22%) 등도 오르고 있다. 주성엔지니어링(-1.56%), 심텍(-4.18%), 이오테크닉스(-0.85%) 등 반도체 소부장(소재·부품·장비) 종목은 대체로 약세다. 전날...",
-    "link": "http://www.seouleconews.com/news/articleView.html?idxno=95949",
+    "code": "989857",
+    "name": "(주)원익아이피에스SMC내자_ERP",
+    "title": "반도체주 맥 빠짐?⋯양대 시장 혼조세",
+    "description": "반도체 소재·부품·장비(소부장) 관련주인 심텍(-3.81%), 피에스케이(-2.60%), 주성엔지니어링(-2.23%), 원익IPS(-2.09%), 이수페타시스(-0.80%) 등도 약세를 이어갔다. 반면 이날 희토류 및 핵심광물 관련주는 강세를 보였다....",
+    "link": "https://www.ilyosisa.co.kr/news/article.html?no=259777",
+    "pubDate": "2026-12-23",
+    "biz_word": false
+   },
+   {
+    "code": "873946",
+    "name": "(주)탑엔지니어링",
+    "title": "초전도체 관련주 전반적 강세…신성델타테크 9%대 껑충",
+    "description": "인지컨트롤스(+2.28%), 모비스(+2.22%), 그린리소스(+1.37%), 탑엔지니어링(+0.84%), 인지디스플레(+0.18%) 등도 상승세를 보이고 있다. 반면 아모텍은 전 거래일과 동일한 가격에 거래되고 있으며 비츠로테크는 0.21...",
+    "link": "https://www.cbci.co.kr/news/articleView.html?idxno=637985",
+    "pubDate": "2026-12-21",
+    "biz_word": false
+   },
+   {
+    "code": "879551",
+    "name": "자화전자(주)",
+    "title": "스마트폰 상장기업 브랜드평판 2026년 12월 빅데이터…1위 삼성전자·2위...",
+    "description": "아모텍, 자화전자, 디케이티 순으로 분석됐다. 스마트폰 관련 상장기업 브랜드평판 1위를 기록한 삼성전자 브랜드는 참여지수 19,468,482, 미디어지수 11,096,564, 소통지수 13,850,919, 커뮤니티지수 14,090,541...",
+    "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640046",
     "pubDate": "2026-12-30",
     "biz_word": false
+   },
+   {
+    "code": "989751",
+    "name": "엘지전자(주)생산기술원(평택)_ERP",
+    "title": "12월 5주 주요 제조업 전망",
+    "description": "6세대 IT OLED 양산·수율 경쟁 본격화 △폴더블·하이엔드 분야 기술 경쟁 심화 △휴머노이드 로봇·XR... 전망함 □ LG전자, B2B 전용 AI홈 솔루션 'LG 씽큐 프로' 글로벌 서비스 확대 - LG전자는 27일 B2B 전용 AI홈 솔루션...",
+    "link": "https://www.laborplus.co.kr/news/articleView.html?idxno=42074",
+    "pubDate": "2026-12-29",
+    "biz_word": false
+   },
+   {
+    "code": "989640",
+    "name": "삼성전자㈜-생산기술연구소_ERP",
+    "title": "\"내년 코스피 7000 회복 기대…반도체·전력·건설·로봇 주목하라\"",
+    "description": "2027년 주도주로는 반도체(삼성전자·SK하이닉스), 전력 인프라(현대일렉트릭·효성중공업·LS일렉트릭), 건설(GS건설), 로봇을 꼽았다. 염 이사는 \"내년 코스피 7000 이상 회복을 보는 만큼 반도체는 핵심\"이라며 \"중국산...",
+    "link": "https://www.newsis.com/view/NISX20261231_0003930655",
+    "pubDate": "2026-12-31",
+    "biz_word": true
+   },
+   {
+    "code": "989898",
+    "name": "삼성중공업(주)거제조선소_ERP",
+    "title": "[주식마감] AI 보안 위협 부각에 '보안주' 급등... 엔키화이트햇, 휴네시...",
+    "description": "해당 플랫폼은 취약점 탐색부터 실제 침투 가능성 검증, 보안 조치 확인까지 자동화하는 것이 특징이다.... DB, 삼성중공업, 대우건설, 키다리스튜디오, BNK금융지주, 한온시스템, 팬오션, 제일기획, 삼성E&A, 카카오...",
+    "link": "https://www.ggilbo.com/news/articleView.html?idxno=1199431",
+    "pubDate": "2026-12-14",
+    "biz_word": false
+   },
+   {
+    "code": "871065",
+    "name": "(주)한랩",
+    "title": "충북도-오송 CEO포럼, 117회 송년회…바이오 유공자 7명 표창",
+    "description": "행사장을 찾은 50여 명에는 신용한 충북도지사와 이장섭 청주시장, 오송첨단의료산업진흥재단, 한국보건산업진흥원, 충북대학교 약학대학, 한국생명공학연구원, ㈜한랩, ㈜옵티팜 등의 기관장과 기업 대표가 포함됐다....",
+    "link": "https://www.gukjenews.com/news/articleView.html?idxno=3783433",
+    "pubDate": "2026-12-16",
+    "biz_word": false
+   },
+   {
+    "code": "989816",
+    "name": "현대트랜시스(주)_ERP",
+    "title": "로봇·자율주행에 미래 건 현대차그룹…정의선 2년 연속 CES행에 쏠리는...",
+    "description": "기아 PBV에 로보틱스 결합…현대모비스는 로봇 핵심 부품 공개 주요 계열사 경영진도 동행 전망…미래사업... 현대모비스와 현대트랜시스·현대글로비스 등 부품·물류 계열사 경영진도 참석한다. ◆ 공장 밖으로 나오는...",
+    "link": "https://www.ddaily.co.kr/page/view/2026122321495860815",
+    "pubDate": "2026-12-26",
+    "biz_word": true
    }
   ]
  },
  "history": [
-  {
-   "date": "2026-12-02",
-   "counts": {
-    "received": 69387,
-    "old": 26027,
-    "no_name": 16890,
-    "list_type": 6263,
-    "ctx": 4005,
-    "ctxwin": 3318,
-    "excl": 378,
-    "mq_reject": 515,
-    "mq_uncertain": 77,
-    "dup": 4916,
-    "stock_signal": 1253,
-    "stock_excluded": 0,
-    "kept": 6998
-   }
-  },
   {
    "date": "2026-12-03",
    "counts": {
@@ -1281,12 +1263,30 @@
     "stock_excluded": 0,
     "kept": 6677
    }
+  },
+  {
+   "date": "2027-01-02",
+   "counts": {
+    "received": 65668,
+    "old": 26533,
+    "no_name": 15017,
+    "list_type": 5282,
+    "ctx": 4340,
+    "ctxwin": 3130,
+    "excl": 290,
+    "mq_reject": 1216,
+    "mq_uncertain": 230,
+    "dup": 3216,
+    "stock_signal": 793,
+    "stock_excluded": 0,
+    "kept": 6414
+   }
   }
  ],
  "paging": {
   "queries": 593,
-  "calls": 754,
-  "multi_page_queries": 37,
+  "calls": 729,
+  "multi_page_queries": 31,
   "capped_queries": [
    "우리시스템",
    "(주)온",
@@ -1299,9 +1299,9 @@
   ]
  },
  "match_stats": {
-  "ok": 10245,
-  "uncertain": 254,
-  "reject": 1371,
+  "ok": 9630,
+  "uncertain": 230,
+  "reject": 1216,
   "common_mode": [
    "W05TSW",
    "W01J8R",
@@ -1326,29 +1326,29 @@
    "promoted": 0,
    "kept": 100,
    "failed": 0,
-   "skipped_cap": 133
+   "skipped_cap": 109
   }
  },
  "view_stats": {
-  "biz": 12143,
-  "gen": 4241,
-  "fold": 10629,
+  "biz": 11828,
+  "gen": 4286,
+  "fold": 10800,
   "other": 0,
   "unclassified": 385,
-  "old_drop": 48705
+  "old_drop": 49278
  },
  "event_classify": {
   "on": true,
-  "asked": 822,
-  "answered": 822,
+  "asked": 495,
+  "answered": 495,
   "failed": 0,
   "skipped_cap": 0,
-  "calls": 55,
+  "calls": 33,
   "batches_submitted": 1,
   "batches_collected": 1,
   "batches_waiting": 0,
-  "input_tokens": 234015,
-  "output_tokens": 49330,
+  "input_tokens": 140685,
+  "output_tokens": 29734,
   "mode": "batch"
  }
 }
